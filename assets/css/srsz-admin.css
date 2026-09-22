@@ -1,0 +1,276 @@
+/**
+ * Scale Ring Size — settings screen.
+ */
+
+.srsz-admin__heading {
+	margin-bottom: 4px;
+}
+
+.srsz-admin__lead {
+	max-width: 70ch;
+	margin-top: 0;
+	color: #50575e;
+	font-size: 14px;
+}
+
+.srsz-admin__layout {
+	display: grid;
+	grid-template-columns: minmax( 0, 1fr );
+	gap: 24px;
+	align-items: start;
+	margin-top: 16px;
+}
+
+@media screen and ( min-width: 1280px ) {
+	.srsz-admin__layout {
+		grid-template-columns: minmax( 0, 1fr ) minmax( 380px, 520px );
+	}
+
+	.srsz-admin__preview {
+		position: sticky;
+		top: 46px;
+	}
+}
+
+.srsz-admin__form {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	padding: 0 20px 20px;
+}
+
+.srsz-admin__tabs {
+	margin: 0 -20px 16px;
+	padding: 12px 20px 0;
+	border-bottom: 1px solid #dcdcde;
+}
+
+.srsz-admin__tabs .nav-tab {
+	cursor: pointer;
+	font-size: 13px;
+}
+
+.srsz-admin__section-title {
+	margin: 24px 0 4px;
+	padding-top: 16px;
+	border-top: 1px solid #f0f0f1;
+	font-size: 14px;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	color: #646970;
+}
+
+.srsz-admin__panel > .srsz-admin__section-title:first-child {
+	margin-top: 8px;
+	padding-top: 0;
+	border-top: 0;
+}
+
+.srsz-admin__note {
+	max-width: 80ch;
+	padding: 12px 14px;
+	background: #f6f7f7;
+	border-left: 3px solid #2271b1;
+	border-radius: 0 4px 4px 0;
+	font-size: 13px;
+	line-height: 1.7;
+}
+
+/* ------------------------------------------------------------- Fields */
+
+.srsz-admin__check {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin-bottom: 8px;
+	line-height: 1.5;
+}
+
+.srsz-admin__cards {
+	display: grid;
+	grid-template-columns: repeat( auto-fit, minmax( 240px, 1fr ) );
+	gap: 10px;
+	max-width: 720px;
+}
+
+.srsz-admin__card {
+	display: flex;
+	gap: 10px;
+	padding: 14px;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	cursor: pointer;
+	transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.srsz-admin__card:hover {
+	border-color: #2271b1;
+}
+
+.srsz-admin__card:has( input:checked ) {
+	border-color: #2271b1;
+	box-shadow: 0 0 0 1px #2271b1;
+}
+
+.srsz-admin__card-body strong {
+	display: block;
+	margin-bottom: 2px;
+}
+
+.srsz-admin__card-body span {
+	display: block;
+	color: #646970;
+	font-size: 12.5px;
+	line-height: 1.6;
+}
+
+.srsz-admin__grid {
+	display: grid;
+	grid-template-columns: repeat( auto-fit, minmax( 190px, 1fr ) );
+	gap: 12px 16px;
+	max-width: 900px;
+	margin-bottom: 8px;
+}
+
+.srsz-admin__field {
+	margin: 0;
+}
+
+.srsz-admin__field > label {
+	display: block;
+	margin-bottom: 4px;
+	font-weight: 600;
+	font-size: 13px;
+}
+
+.srsz-admin__slider {
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+	max-width: 420px;
+	width: 100%;
+}
+
+.srsz-admin__slider-range {
+	flex: 1 1 auto;
+	min-width: 120px;
+	accent-color: #2271b1;
+}
+
+.srsz-admin__slider-num {
+	width: 82px;
+}
+
+.srsz-admin__unit {
+	color: #646970;
+	font-size: 12px;
+}
+
+/* ---------------------------------------------------------- Repeater */
+
+.srsz-admin__repeater-row {
+	position: relative;
+	padding: 14px 16px;
+	margin-bottom: 10px;
+	background: #f6f7f7;
+	border-radius: 6px;
+}
+
+.srsz-admin__repeater-row .srsz-admin__field + .srsz-admin__field {
+	margin-top: 10px;
+}
+
+.srsz-admin__repeater-row .button-link-delete {
+	margin-top: 8px;
+}
+
+/* ------------------------------------------------------------- Usage */
+
+.srsz-admin__howto-grid {
+	display: grid;
+	grid-template-columns: repeat( auto-fit, minmax( 260px, 1fr ) );
+	gap: 12px;
+	margin-bottom: 8px;
+}
+
+.srsz-admin__howto-card {
+	padding: 16px;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+}
+
+.srsz-admin__howto-card h3 {
+	margin: 0 0 6px;
+	font-size: 14px;
+}
+
+.srsz-admin__howto-card p {
+	margin: 0 0 10px;
+	color: #50575e;
+	font-size: 13px;
+	line-height: 1.7;
+}
+
+.srsz-admin__code {
+	display: block;
+	margin-bottom: 6px;
+	padding: 8px 10px;
+	background: #f0f0f1;
+	border-radius: 4px;
+	font-size: 12.5px;
+	word-break: break-all;
+}
+
+.srsz-admin__ref {
+	max-width: 720px;
+}
+
+/* ----------------------------------------------------------- Preview */
+
+.srsz-admin__preview {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	padding: 16px;
+}
+
+.srsz-admin__preview-head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 10px;
+	flex-wrap: wrap;
+}
+
+.srsz-admin__preview-head h2 {
+	margin: 0;
+	font-size: 15px;
+}
+
+.srsz-admin__preview-modes .button.is-active {
+	border-color: #2271b1;
+	color: #2271b1;
+}
+
+.srsz-admin__preview-stage {
+	margin-top: 12px;
+	padding: 16px;
+	border: 1px dashed #dcdcde;
+	border-radius: 6px;
+	overflow: auto;
+	max-height: 70vh;
+}
+
+.srsz-admin__preview-stage .srsz {
+	margin-inline: auto;
+	transition: max-width 0.2s ease;
+}
+
+.srsz-admin__submit {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	margin-top: 24px;
+	padding-top: 16px;
+	border-top: 1px solid #f0f0f1;
+}

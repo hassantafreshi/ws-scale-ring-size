@@ -1,0 +1,1187 @@
+# Copyright (C) 2026 White Studio
+# This file is distributed under the GPL-2.0-or-later license.
+msgid ""
+msgstr ""
+"Project-Id-Version: Scale Ring Size 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/scale-ring-size\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-09-22T00:00:00+00:00\n"
+"X-Domain: scale-ring-size\n"
+
+#. translators: 1: kind of device, such as Phone or Tablet, 2: screen density in pixels per inch, 3: CSS pixels per millimetre.
+#: includes/class-srsz-render.php:864
+msgid "%1$s screen, %2$s pixels per inch — 1 mm is drawn as %3$s px."
+msgstr ""
+
+#: includes/class-srsz-admin.php:748
+msgid "A CSS pixel is not a fixed physical length, so a circle drawn without knowing the display would be about 40% too small on a phone. The sizer reads the screen resolution and pixel density the browser reports, looks the device up in a profile table, and works out how many pixels make a millimetre. Known devices are exact; anything else is derived from the screen resolution and is usually within a few per cent. Browser zoom is folded into the pixel ratio and cancels out of the calculation, but the visitor is still told to stay at 100% because a zoomed page can crop the circle."
+msgstr ""
+
+#: includes/class-srsz-admin.php:381
+msgid "A dark board makes a silver or white-gold band easier to see."
+msgstr ""
+
+#: includes/class-srsz-admin.php:369
+msgid "A hex colour, an rgba() value, or transparent. A translucent fill helps the visitor see where the circle is."
+msgstr ""
+
+#: includes/class-srsz-admin.php:746
+msgid "A note on accuracy"
+msgstr ""
+
+#: includes/class-srsz-schema.php:204
+msgid "A phone or tablet"
+msgstr ""
+
+#: includes/class-srsz-schema.php:200
+msgid "A ring that already fits"
+msgstr ""
+
+#: includes/class-srsz-admin.php:362
+msgid "A thin outline is easier to line up with the inside edge of a band."
+msgstr ""
+
+#: includes/class-srsz-admin.php:329
+msgid "Accent"
+msgstr ""
+
+#: includes/class-srsz-admin.php:330
+msgid "Accent (hover)"
+msgstr ""
+
+#: blocks/ring-sizer/index.js:151
+#: includes/integrations/class-srsz-elementor-widget.php:207
+#: includes/integrations/class-srsz-wpbakery.php:144
+msgid "Accent colour"
+msgstr ""
+
+#: includes/class-srsz-admin.php:631
+msgid "Add JSON-LD to pages containing the sizer"
+msgstr ""
+
+#: includes/class-srsz-admin.php:667
+msgid "Add a question"
+msgstr ""
+
+#: includes/class-srsz-admin.php:687
+msgid "Add the block called Ring Sizer. It sits in its own “Scale Ring Size” category. Each block can override the steps, wording and accent colour in the sidebar."
+msgstr ""
+
+#: includes/class-srsz-admin.php:695
+msgid "Add the element “Ring Sizer” from the Scale Ring Size category."
+msgstr ""
+
+#: includes/class-srsz-admin.php:682
+msgid "Adding the sizer to a page"
+msgstr ""
+
+#: includes/class-srsz-admin.php:480
+msgid "Also show"
+msgstr ""
+
+#: includes/class-srsz-admin.php:620
+msgid "Always treat as a product page"
+msgstr ""
+
+#: includes/class-srsz-admin.php:619
+msgid "Always treat as a size guide page"
+msgstr ""
+
+#: includes/class-srsz-render.php:753
+msgid "Animation: a ring is placed on the on-screen circle and the circle shrinks to match it"
+msgstr ""
+
+#: includes/class-srsz-admin.php:92
+#: includes/class-srsz-admin.php:658
+msgid "Answer"
+msgstr ""
+
+#: includes/class-srsz-admin.php:496
+msgid "Arabic-Indic (١٢٣)"
+msgstr ""
+
+#: includes/class-srsz-admin.php:713
+msgid "Attribute"
+msgstr ""
+
+#: includes/class-srsz-schema.php:172
+msgid "Automatic screen sizing from the device resolution and pixel density"
+msgstr ""
+
+#: includes/class-srsz-admin.php:337
+msgid "Base background"
+msgstr ""
+
+#: includes/class-srsz-render.php:683
+msgid "Between two sizes? Take the larger one"
+msgstr ""
+
+#: includes/class-srsz-admin.php:686
+msgid "Block editor"
+msgstr ""
+
+#: includes/class-srsz-admin.php:373
+msgid "Board behind the circle"
+msgstr ""
+
+#: includes/class-srsz-admin.php:334
+#: includes/class-srsz-admin.php:428
+msgid "Body text"
+msgstr ""
+
+#: includes/class-srsz-admin.php:338
+msgid "Borders"
+msgstr ""
+
+#: includes/class-srsz-admin.php:563
+#: includes/class-srsz-render.php:582
+msgid "Browse rings in this size"
+msgstr ""
+
+#: includes/class-srsz-admin.php:308
+msgid "Browser zoom"
+msgstr ""
+
+#: includes/class-srsz-admin.php:555
+msgid "Button after the result"
+msgstr ""
+
+#: blocks/ring-sizer/index.js:127
+#: includes/integrations/class-srsz-elementor-widget.php:179
+#: includes/integrations/class-srsz-wpbakery.php:132
+msgid "Button label"
+msgstr ""
+
+#: blocks/ring-sizer/index.js:135
+#: includes/integrations/class-srsz-elementor-widget.php:188
+#: includes/integrations/class-srsz-wpbakery.php:138
+msgid "Button link"
+msgstr ""
+
+#: includes/class-srsz-sizes.php:44
+msgid "CH"
+msgstr ""
+
+#: includes/class-srsz-admin.php:376
+msgid "Chequerboard"
+msgstr ""
+
+#: includes/class-srsz-settings.php:145
+msgid "Choose the larger size, especially if your knuckle is wide or the band is broad."
+msgstr ""
+
+#: includes/class-srsz-admin.php:366
+msgid "Circle fill"
+msgstr ""
+
+#: includes/class-srsz-render.php:650
+msgid "Circumference (mm)"
+msgstr ""
+
+#: blocks/ring-sizer/index.js:147
+msgid "Colour"
+msgstr ""
+
+#: includes/class-srsz-admin.php:341
+msgid "Colours"
+msgstr ""
+
+#: includes/class-srsz-admin.php:170
+msgid "Colours, spacing and type update as you edit. Sections and steps refresh after you save."
+msgstr ""
+
+#: includes/class-srsz-admin.php:124
+msgid "Configure the ring sizer once here. Every Gutenberg block, Elementor widget, WPBakery element and shortcode inherits these settings unless it overrides them."
+msgstr ""
+
+#: blocks/ring-sizer/index.js:109
+#: includes/integrations/class-srsz-elementor-widget.php:154
+#: includes/integrations/class-srsz-wpbakery.php:122
+#: includes/integrations/class-srsz-wpbakery.php:128
+#: includes/integrations/class-srsz-wpbakery.php:134
+#: includes/integrations/class-srsz-wpbakery.php:140
+msgid "Content"
+msgstr ""
+
+#: includes/class-srsz-admin.php:116
+msgid "Content & button"
+msgstr ""
+
+#: includes/class-srsz-schema.php:175
+msgid "Conversion between ISO, US, UK and Japanese sizes"
+msgstr ""
+
+#: blocks/ring-sizer/index.js:102
+#: includes/integrations/class-srsz-elementor-widget.php:113
+#: includes/integrations/class-srsz-wpbakery.php:99
+msgid "Conversion table"
+msgstr ""
+
+#: includes/class-srsz-admin.php:389
+msgid "Corner radius"
+msgstr ""
+
+#: includes/class-srsz-admin.php:574
+msgid "Credit line"
+msgstr ""
+
+#: includes/class-srsz-admin.php:588
+msgid "Credit link"
+msgstr ""
+
+#: includes/class-srsz-admin.php:584
+msgid "Credit text"
+msgstr ""
+
+#: includes/class-srsz-admin.php:379
+msgid "Dark"
+msgstr ""
+
+#: includes/class-srsz-admin.php:591
+msgid "Defaults to the plugin product page. The link is marked nofollow."
+msgstr ""
+
+#: includes/class-srsz-admin.php:113
+#: includes/integrations/class-srsz-wpbakery.php:147
+#: includes/integrations/class-srsz-wpbakery.php:153
+msgid "Design"
+msgstr ""
+
+#: includes/class-srsz-render.php:870
+msgid "Desktop"
+msgstr ""
+
+#: includes/class-srsz-admin.php:618
+msgid "Detect automatically"
+msgstr ""
+
+#: includes/class-srsz-admin.php:490
+msgid "Digits"
+msgstr ""
+
+#: includes/class-srsz-admin.php:621
+msgid "Do not output any schema"
+msgstr ""
+
+#: includes/class-srsz-render.php:491
+msgid "Draw a line across the overlap with a pen."
+msgstr ""
+
+#: includes/class-srsz-admin.php:690
+msgid "Elementor"
+msgstr ""
+
+#: includes/class-srsz-render.php:684
+msgid "Especially if your knuckle is wide or the band is broad."
+msgstr ""
+
+#: includes/integrations/class-srsz-wpbakery.php:151
+msgid "Extra CSS class"
+msgstr ""
+
+#: blocks/ring-sizer/index.js:101
+#: includes/class-srsz-admin.php:284
+msgid "Extra sections"
+msgstr ""
+
+#: blocks/ring-sizer/index.js:104
+#: includes/integrations/class-srsz-elementor-widget.php:115
+#: includes/integrations/class-srsz-wpbakery.php:113
+msgid "FAQ"
+msgstr ""
+
+#: includes/class-srsz-admin.php:290
+msgid "FAQ accordion (uses the questions on the Schema tab)"
+msgstr ""
+
+#: includes/class-srsz-render.php:348
+msgid "Find a ring that already fits"
+msgstr ""
+
+#: includes/class-srsz-admin.php:543
+#: includes/class-srsz-render.php:321
+msgid "Find your ring size with your phone"
+msgstr ""
+
+#: includes/class-srsz-render.php:507
+msgid "Finger circumference (mm)"
+msgstr ""
+
+#: includes/class-srsz-render.php:680
+msgid "Fingers are smaller in the morning and in the cold, and a little larger in the evening."
+msgstr ""
+
+#: blocks/ring-sizer/index.js:67
+#: includes/integrations/class-srsz-elementor-widget.php:91
+msgid "Flow"
+msgstr ""
+
+#: includes/class-srsz-admin.php:112
+msgid "Flow & steps"
+msgstr ""
+
+#: includes/class-srsz-admin.php:493
+msgid "Follow the site language"
+msgstr ""
+
+#: includes/class-srsz-admin.php:421
+msgid "Font family"
+msgstr ""
+
+#: includes/class-srsz-render.php:688
+msgid "For a band wider than about 6 mm, go up half a size."
+msgstr ""
+
+#: includes/class-srsz-admin.php:386
+msgid "Frame"
+msgstr ""
+
+#: includes/class-srsz-render.php:731
+msgid "Frequently asked questions"
+msgstr ""
+
+#: includes/class-srsz-admin.php:165
+msgid "Full"
+msgstr ""
+
+#: blocks/ring-sizer/index.js:74
+#: includes/class-srsz-admin.php:234
+#: includes/integrations/class-srsz-elementor-widget.php:104
+#: includes/integrations/class-srsz-wpbakery.php:62
+msgid "Guided steps"
+msgstr ""
+
+#: blocks/ring-sizer/index.js:26
+#: includes/integrations/class-srsz-elementor-widget.php:128
+#: includes/integrations/class-srsz-wpbakery.php:42
+msgid "Hide"
+msgstr ""
+
+#: includes/class-srsz-admin.php:301
+msgid "Hide the circle and offer the thread method only"
+msgstr ""
+
+#: includes/class-srsz-settings.php:132
+msgid "How do I find my ring size without a ring?"
+msgstr ""
+
+#: includes/class-srsz-settings.php:136
+msgid "How does the page know how big my screen is?"
+msgstr ""
+
+#: includes/class-srsz-render.php:306
+msgid "How it works"
+msgstr ""
+
+#: includes/class-srsz-admin.php:118
+msgid "How to add it"
+msgstr ""
+
+#: includes/class-srsz-schema.php:194
+msgid "How to find your ring size with your phone"
+msgstr ""
+
+#: includes/class-srsz-settings.php:144
+msgid "I am between two sizes. Which should I order?"
+msgstr ""
+
+#: includes/class-srsz-render.php:389
+msgid "I have no ring — measure with thread"
+msgstr ""
+
+#: includes/class-srsz-sizes.php:25
+msgid "ISO / EU / Iran (circumference in mm)"
+msgstr ""
+
+#: includes/class-srsz-admin.php:635
+msgid "If your SEO plugin already outputs an FAQ block on the same page, turn the FAQ off here to avoid duplicates."
+msgstr ""
+
+#: includes/class-srsz-admin.php:633
+msgid "Include the FAQ questions"
+msgstr ""
+
+#: includes/class-srsz-admin.php:632
+msgid "Include the HowTo steps"
+msgstr ""
+
+#: includes/class-srsz-admin.php:423
+msgid "Inherit from the theme"
+msgstr ""
+
+#. translators: 1: inner diameter in millimetres, 2: inner circumference in millimetres.
+#: includes/class-srsz-render.php:860
+msgid "Inner diameter %1$s mm · circumference %2$s mm"
+msgstr ""
+
+#: includes/class-srsz-render.php:649
+msgid "Inner diameter (mm)"
+msgstr ""
+
+#: includes/class-srsz-admin.php:393
+msgid "Inner padding"
+msgstr ""
+
+#: blocks/ring-sizer/index.js:95
+#: includes/integrations/class-srsz-elementor-widget.php:111
+#: includes/integrations/class-srsz-wpbakery.php:85
+msgid "Intro step"
+msgstr ""
+
+#: includes/class-srsz-admin.php:254
+msgid "Intro step explaining how it works"
+msgstr ""
+
+#: includes/class-srsz-admin.php:235
+msgid "Intro, measuring and result as numbered steps. Best on a dedicated size guide page."
+msgstr ""
+
+#: includes/class-srsz-sizes.php:43
+msgid "JP"
+msgstr ""
+
+#: includes/class-srsz-admin.php:610
+msgid "JSON-LD is printed only on pages that actually contain the sizer, so search engines see the tool and the questions in context."
+msgstr ""
+
+#: includes/class-srsz-sizes.php:28
+msgid "Japan / China"
+msgstr ""
+
+#: includes/class-srsz-admin.php:242
+msgid "Just the measuring tool, with no intro or result step. Best inside a product page."
+msgstr ""
+
+#: includes/class-srsz-render.php:691
+msgid "Keep the browser at 100%"
+msgstr ""
+
+#: includes/class-srsz-admin.php:562
+msgid "Label"
+msgstr ""
+
+#: includes/class-srsz-render.php:452
+msgid "Larger"
+msgstr ""
+
+#: includes/class-srsz-admin.php:509
+msgid "Largest circumference"
+msgstr ""
+
+#: includes/class-srsz-admin.php:494
+msgid "Latin (123)"
+msgstr ""
+
+#: includes/class-srsz-render.php:468
+msgid "Lay the phone flat and rest the ring on the circle without pressing. Looking at the screen from an angle skews the result."
+msgstr ""
+
+#: includes/class-srsz-schema.php:218
+msgid "Lay the phone flat on a table and rest a ring that fits on top of the circle."
+msgstr ""
+
+#: includes/class-srsz-render.php:353
+msgid "Lay your phone flat on a table and place a ring that fits the right finger on top of the circle."
+msgstr ""
+
+#: blocks/ring-sizer/index.js:69
+#: includes/class-srsz-admin.php:228
+#: includes/integrations/class-srsz-elementor-widget.php:99
+#: includes/integrations/class-srsz-wpbakery.php:56
+msgid "Layout"
+msgstr ""
+
+#: includes/class-srsz-admin.php:550
+msgid "Leave both empty to use the built-in translated text."
+msgstr ""
+
+#: includes/class-srsz-admin.php:424
+msgid "Leave empty to inherit the theme font. The plugin does not load web fonts; add the font through your theme."
+msgstr ""
+
+#: includes/integrations/class-srsz-elementor-widget.php:209
+#: includes/integrations/class-srsz-wpbakery.php:146
+msgid "Leave empty to use the colour set under Tools → Ring Sizer."
+msgstr ""
+
+#: blocks/ring-sizer/index.js:152
+msgid "Leave unset to use the colour from Tools → Ring Sizer."
+msgstr ""
+
+#: includes/class-srsz-admin.php:402
+msgid "Lift panels with a soft shadow"
+msgstr ""
+
+#: includes/class-srsz-admin.php:448
+msgid "Line height"
+msgstr ""
+
+#: includes/class-srsz-admin.php:566
+msgid "Link"
+msgstr ""
+
+#: includes/class-srsz-admin.php:163
+msgid "Live preview"
+msgstr ""
+
+#: includes/class-srsz-admin.php:432
+msgid "Main heading"
+msgstr ""
+
+#: includes/class-srsz-render.php:490
+msgid "Mark where the ends overlap"
+msgstr ""
+
+#: includes/class-srsz-schema.php:223
+msgid "Match the circle to the band"
+msgstr ""
+
+#: includes/class-srsz-render.php:515
+msgid "Matching size"
+msgstr ""
+
+#: includes/class-srsz-admin.php:397
+msgid "Maximum width"
+msgstr ""
+
+#: includes/class-srsz-render.php:307
+msgid "Measure"
+msgstr ""
+
+#: includes/class-srsz-render.php:568
+msgid "Measure again"
+msgstr ""
+
+#: includes/class-srsz-render.php:679
+msgid "Measure at the end of the day"
+msgstr ""
+
+#: includes/class-srsz-settings.php:141
+msgid "Measure at the end of the day at room temperature. Fingers are smaller in the morning and in the cold, and larger in heat."
+msgstr ""
+
+#: includes/class-srsz-schema.php:173
+msgid "Measure by placing a ring on the screen"
+msgstr ""
+
+#: includes/class-srsz-admin.php:268
+msgid "Measure the finger with thread"
+msgstr ""
+
+#: includes/class-srsz-schema.php:174
+msgid "Measure the finger with thread or a paper strip"
+msgstr ""
+
+#: includes/class-srsz-render.php:497
+msgid "Measure the length with a ruler"
+msgstr ""
+
+#: blocks/ring-sizer/index.js:177
+msgid "Measuring is interactive on the published page, where the sizer reads the real screen density."
+msgstr ""
+
+#: includes/class-srsz-render.php:415
+msgid "Measuring method"
+msgstr ""
+
+#: blocks/ring-sizer/index.js:82
+#: includes/class-srsz-admin.php:263
+#: includes/integrations/class-srsz-elementor-widget.php:137
+#: includes/integrations/class-srsz-wpbakery.php:70
+msgid "Measuring methods"
+msgstr ""
+
+#: includes/class-srsz-admin.php:289
+msgid "Measuring tips"
+msgstr ""
+
+#: blocks/ring-sizer/index.js:75
+#: includes/class-srsz-admin.php:241
+#: includes/integrations/class-srsz-elementor-widget.php:105
+#: includes/integrations/class-srsz-wpbakery.php:63
+msgid "Measuring tool only"
+msgstr ""
+
+#: includes/class-srsz-admin.php:377
+msgid "Millimetre grid"
+msgstr ""
+
+#: includes/class-srsz-admin.php:303
+msgid "Most phones and tablets are recognised exactly. For anything else the density is worked out from the screen resolution, which is usually within a few per cent. Choose the thread method if you would rather not show an approximate circle."
+msgstr ""
+
+#: includes/class-srsz-admin.php:335
+msgid "Muted text"
+msgstr ""
+
+#: includes/class-srsz-admin.php:311
+msgid "Nothing is stored on the visitor device, no cookie is set and nothing is sent to the server. The measurement happens entirely in the browser."
+msgstr ""
+
+#: includes/class-srsz-admin.php:580
+msgid "Off by default. Turn it on to link back to the plugin from the front end."
+msgstr ""
+
+#: includes/class-srsz-admin.php:623
+msgid "On a shop product the tool and its questions are attached to the Product your store already publishes, so nothing competes with it. On a guide page the tool is described in its own right as a WebApplication with a HowTo and an FAQ."
+msgstr ""
+
+#: includes/class-srsz-render.php:349
+msgid "One you wear on the finger you are buying for. The page sizes itself to your screen on its own, so there is nothing to set up."
+msgstr ""
+
+#: includes/class-srsz-admin.php:569
+msgid "Open in a new tab"
+msgstr ""
+
+#: includes/class-srsz-schema.php:211
+msgid "Open the page at 100% zoom"
+msgstr ""
+
+#: includes/class-srsz-admin.php:273
+msgid "Opens on"
+msgstr ""
+
+#: includes/class-srsz-admin.php:359
+msgid "Outline thickness"
+msgstr ""
+
+#: includes/class-srsz-admin.php:627
+msgid "Output"
+msgstr ""
+
+#: includes/class-srsz-admin.php:704
+msgid "PHP template"
+msgstr ""
+
+#: includes/class-srsz-admin.php:615
+msgid "Page type"
+msgstr ""
+
+#: includes/class-srsz-admin.php:336
+msgid "Panel background"
+msgstr ""
+
+#: includes/class-srsz-admin.php:495
+msgid "Persian (۱۲۳)"
+msgstr ""
+
+#: includes/class-srsz-admin.php:166
+#: includes/class-srsz-render.php:868
+msgid "Phone"
+msgstr ""
+
+#: includes/class-srsz-admin.php:267
+msgid "Place a ring on the screen"
+msgstr ""
+
+#: includes/class-srsz-schema.php:217
+msgid "Place the ring on the circle"
+msgstr ""
+
+#: includes/class-srsz-render.php:378
+msgid "Place the ring on the circle, then shrink the circle until it hides underneath."
+msgstr ""
+
+#: includes/class-srsz-admin.php:378
+msgid "Plain"
+msgstr ""
+
+#: includes/class-srsz-admin.php:469
+msgid "Primary system"
+msgstr ""
+
+#: includes/class-srsz-admin.php:644
+msgid "Publisher"
+msgstr ""
+
+#: includes/class-srsz-render.php:352
+msgid "Put a ring on the circle"
+msgstr ""
+
+#: includes/class-srsz-admin.php:91
+#: includes/class-srsz-admin.php:654
+msgid "Question"
+msgstr ""
+
+#: includes/class-srsz-admin.php:649
+msgid "Questions"
+msgstr ""
+
+#: includes/class-srsz-admin.php:502
+msgid "Range you sell"
+msgstr ""
+
+#: includes/class-srsz-schema.php:229
+msgid "Read the size"
+msgstr ""
+
+#: includes/class-srsz-admin.php:93
+#: includes/class-srsz-admin.php:661
+msgid "Remove"
+msgstr ""
+
+#: includes/class-srsz-admin.php:90
+msgid "Remove this question?"
+msgstr ""
+
+#: includes/class-srsz-admin.php:89
+msgid "Reset every option back to the defaults?"
+msgstr ""
+
+#: includes/class-srsz-admin.php:156
+msgid "Reset to defaults"
+msgstr ""
+
+#: blocks/ring-sizer/index.js:96
+#: includes/integrations/class-srsz-elementor-widget.php:112
+#: includes/integrations/class-srsz-wpbakery.php:92
+msgid "Result step"
+msgstr ""
+
+#: includes/class-srsz-admin.php:61
+#: includes/integrations/class-srsz-elementor-widget.php:34
+#: includes/integrations/class-srsz-wpbakery.php:48
+msgid "Ring Sizer"
+msgstr ""
+
+#: includes/class-srsz-render.php:443
+msgid "Ring inner circumference"
+msgstr ""
+
+#: includes/class-srsz-admin.php:275
+msgid "Ring on screen"
+msgstr ""
+
+#: blocks/ring-sizer/index.js:87
+#: includes/integrations/class-srsz-elementor-widget.php:142
+#: includes/integrations/class-srsz-wpbakery.php:76
+msgid "Ring on screen and thread"
+msgstr ""
+
+#: blocks/ring-sizer/index.js:88
+#: includes/integrations/class-srsz-elementor-widget.php:143
+#: includes/integrations/class-srsz-wpbakery.php:77
+msgid "Ring on screen only"
+msgstr ""
+
+#: includes/class-srsz-admin.php:332
+msgid "Ring outline"
+msgstr ""
+
+#: includes/class-srsz-admin.php:641
+#: includes/class-srsz-schema.php:144
+msgid "Ring size calculator"
+msgstr ""
+
+#: includes/class-srsz-render.php:641
+msgid "Ring size conversion table"
+msgstr ""
+
+#: includes/class-srsz-schema.php:156
+msgid "Ring size finder"
+msgstr ""
+
+#: includes/class-srsz-admin.php:585
+#: includes/class-srsz-render.php:613
+msgid "Ring sizer by Scale Ring Size"
+msgstr ""
+
+#: includes/class-srsz-admin.php:154
+msgid "Save settings"
+msgstr ""
+
+#: includes/class-srsz-admin.php:60
+#: includes/class-srsz-admin.php:122
+#: includes/class-srsz-block.php:58
+#: includes/integrations/class-srsz-elementor.php:39
+#: includes/integrations/class-srsz-wpbakery.php:50
+msgid "Scale Ring Size"
+msgstr ""
+
+#: includes/class-srsz-admin.php:117
+msgid "Schema (SEO)"
+msgstr ""
+
+#: includes/class-srsz-render.php:463
+#: includes/class-srsz-render.php:861
+msgid "Screen detected automatically"
+msgstr ""
+
+#: includes/class-srsz-render.php:862
+msgid "Screen size estimated"
+msgstr ""
+
+#: includes/class-srsz-admin.php:691
+msgid "Search the widget panel for “Ring Sizer”. Flow and content controls are in the Content tab, the accent colour in the Style tab."
+msgstr ""
+
+#: includes/class-srsz-admin.php:333
+msgid "Secondary accent"
+msgstr ""
+
+#: includes/class-srsz-admin.php:436
+msgid "Section heading"
+msgstr ""
+
+#: includes/integrations/class-srsz-wpbakery.php:88
+#: includes/integrations/class-srsz-wpbakery.php:95
+#: includes/integrations/class-srsz-wpbakery.php:102
+#: includes/integrations/class-srsz-wpbakery.php:109
+#: includes/integrations/class-srsz-wpbakery.php:116
+msgid "Sections"
+msgstr ""
+
+#: includes/class-srsz-render.php:528
+msgid "See my size"
+msgstr ""
+
+#: includes/integrations/class-srsz-wpbakery.php:52
+msgid "Self-calibrating on-screen ring size finder."
+msgstr ""
+
+#: includes/class-srsz-admin.php:559
+msgid "Send the visitor somewhere after they find their size"
+msgstr ""
+
+#: includes/class-srsz-admin.php:255
+msgid "Separate result step with size conversions"
+msgstr ""
+
+#: includes/class-srsz-plugin.php:115
+msgid "Settings"
+msgstr ""
+
+#: includes/class-srsz-admin.php:206
+msgid "Settings restored to their defaults."
+msgstr ""
+
+#: includes/class-srsz-admin.php:401
+msgid "Shadow"
+msgstr ""
+
+#: includes/class-srsz-admin.php:698
+msgid "Shortcode"
+msgstr ""
+
+#: includes/class-srsz-admin.php:709
+msgid "Shortcode attributes"
+msgstr ""
+
+#: blocks/ring-sizer/index.js:25
+#: includes/integrations/class-srsz-elementor-widget.php:127
+#: includes/integrations/class-srsz-wpbakery.php:41
+msgid "Show"
+msgstr ""
+
+#: includes/class-srsz-admin.php:579
+msgid "Show a small credit line under the sizer"
+msgstr ""
+
+#: includes/class-srsz-admin.php:558
+msgid "Show button"
+msgstr ""
+
+#: includes/class-srsz-admin.php:577
+msgid "Show credit"
+msgstr ""
+
+#: includes/class-srsz-admin.php:300
+msgid "Show the circle anyway, using an estimate"
+msgstr ""
+
+#: includes/class-srsz-schema.php:224
+msgid "Shrink or grow the circle until its outline sits exactly under the inside edge of the band."
+msgstr ""
+
+#: includes/class-srsz-render.php:356
+msgid "Shrink the circle to the inner edge"
+msgstr ""
+
+#: includes/class-srsz-sizes.php:40
+msgid "Size (ISO)"
+msgstr ""
+
+#: includes/class-srsz-admin.php:288
+msgid "Size conversion table"
+msgstr ""
+
+#: includes/class-srsz-admin.php:440
+msgid "Size number"
+msgstr ""
+
+#: includes/class-srsz-admin.php:466
+msgid "Size systems"
+msgstr ""
+
+#: includes/class-srsz-admin.php:115
+msgid "Sizes"
+msgstr ""
+
+#: includes/class-srsz-admin.php:517
+msgid "Slider increment"
+msgstr ""
+
+#: includes/class-srsz-admin.php:444
+msgid "Small print"
+msgstr ""
+
+#: includes/class-srsz-render.php:447
+msgid "Smaller"
+msgstr ""
+
+#: includes/class-srsz-admin.php:505
+msgid "Smallest circumference"
+msgstr ""
+
+#: includes/class-srsz-render.php:484
+msgid "Snug but not tight — it has to slide over the knuckle."
+msgstr ""
+
+#: includes/class-srsz-render.php:385
+msgid "Start measuring"
+msgstr ""
+
+#: includes/class-srsz-admin.php:513
+msgid "Starting value"
+msgstr ""
+
+#: includes/class-srsz-admin.php:250
+msgid "Steps"
+msgstr ""
+
+#: includes/class-srsz-admin.php:608
+msgid "Structured data"
+msgstr ""
+
+#: includes/integrations/class-srsz-elementor-widget.php:199
+msgid "Style"
+msgstr ""
+
+#: blocks/ring-sizer/index.js:119
+#: includes/class-srsz-admin.php:547
+#: includes/integrations/class-srsz-elementor-widget.php:171
+#: includes/integrations/class-srsz-wpbakery.php:126
+msgid "Subtitle"
+msgstr ""
+
+#: includes/class-srsz-sizes.php:29
+msgid "Switzerland"
+msgstr ""
+
+#: includes/class-srsz-admin.php:521
+msgid "Table increment"
+msgstr ""
+
+#: includes/class-srsz-render.php:869
+msgid "Tablet"
+msgstr ""
+
+#: includes/class-srsz-admin.php:331
+msgid "Text on accent"
+msgstr ""
+
+#: includes/class-srsz-render.php:498
+msgid "That length in millimetres is your finger circumference."
+msgstr ""
+
+#: includes/class-srsz-admin.php:476
+msgid "The big number shown to the visitor. In Iran and most of Europe the size number is the inner circumference in millimetres."
+msgstr ""
+
+#: includes/class-srsz-render.php:692
+msgid "The circle is drawn in real millimetres at 100% zoom. Zooming in or out changes what you see on the glass."
+msgstr ""
+
+#: includes/class-srsz-schema.php:230
+msgid "The number shown on screen is your ring size. Use it when you order."
+msgstr ""
+
+#: includes/class-srsz-render.php:322
+msgid "The page sizes itself to your screen automatically. Lay a ring you already own on the circle, or measure your finger with a piece of thread."
+msgstr ""
+
+#: includes/class-srsz-schema.php:212
+msgid "The page sizes itself to your screen automatically. Leave the browser zoom at 100% so the circle is drawn in real millimetres."
+msgstr ""
+
+#: includes/class-srsz-admin.php:356
+msgid "The ring outline"
+msgstr ""
+
+#: includes/class-srsz-admin.php:257
+msgid "There is no calibration step: the sizer reads the screen resolution and pixel density from the device and draws the circle at its true size."
+msgstr ""
+
+#: includes/class-srsz-admin.php:276
+msgid "Thread"
+msgstr ""
+
+#: blocks/ring-sizer/index.js:89
+#: includes/integrations/class-srsz-elementor-widget.php:144
+#: includes/integrations/class-srsz-wpbakery.php:78
+msgid "Thread only"
+msgstr ""
+
+#: blocks/ring-sizer/index.js:103
+#: includes/integrations/class-srsz-elementor-widget.php:114
+#: includes/integrations/class-srsz-wpbakery.php:106
+msgid "Tips"
+msgstr ""
+
+#: includes/class-srsz-render.php:704
+msgid "Tips for an accurate measurement"
+msgstr ""
+
+#: blocks/ring-sizer/index.js:111
+#: includes/class-srsz-admin.php:541
+#: includes/integrations/class-srsz-elementor-widget.php:162
+#: includes/integrations/class-srsz-wpbakery.php:120
+msgid "Title"
+msgstr ""
+
+#. translators: %s: name of the PHP filter.
+#: includes/class-srsz-admin.php:754
+msgid "To add a device of your own, hook the %s filter with the CSS portrait viewport, the device pixel ratio and the panel density in pixels per inch."
+msgstr ""
+
+#: includes/class-srsz-admin.php:640
+msgid "Tool name"
+msgstr ""
+
+#: includes/class-srsz-admin.php:114
+#: includes/class-srsz-admin.php:418
+msgid "Typography"
+msgstr ""
+
+#: includes/class-srsz-sizes.php:42
+msgid "UK"
+msgstr ""
+
+#: includes/class-srsz-sizes.php:27
+msgid "UK / Australia"
+msgstr ""
+
+#: includes/class-srsz-sizes.php:41
+msgid "US"
+msgstr ""
+
+#: includes/class-srsz-sizes.php:26
+msgid "US / Canada"
+msgstr ""
+
+#: includes/class-srsz-admin.php:297
+msgid "Unrecognised devices"
+msgstr ""
+
+#: blocks/ring-sizer/index.js:24
+#: blocks/ring-sizer/index.js:73
+#: blocks/ring-sizer/index.js:86
+#: includes/integrations/class-srsz-elementor-widget.php:103
+#: includes/integrations/class-srsz-elementor-widget.php:126
+#: includes/integrations/class-srsz-elementor-widget.php:141
+msgid "Use global setting"
+msgstr ""
+
+#: includes/class-srsz-admin.php:714
+msgid "Values"
+msgstr ""
+
+#: includes/class-srsz-admin.php:694
+msgid "WPBakery"
+msgstr ""
+
+#: includes/class-srsz-admin.php:310
+msgid "Warn the visitor when the browser is not at 100%"
+msgstr ""
+
+#: includes/class-srsz-render.php:867
+msgid "We cannot size the circle reliably on this device, so use the thread method below."
+msgstr ""
+
+#: includes/class-srsz-admin.php:224
+msgid "What the visitor sees"
+msgstr ""
+
+#: includes/class-srsz-settings.php:140
+msgid "When is the best time to measure?"
+msgstr ""
+
+#: includes/class-srsz-render.php:357
+msgid "When the outline disappears exactly under the inside edge of the band, the number on screen is your size."
+msgstr ""
+
+#: includes/class-srsz-render.php:687
+msgid "Wide bands run tight"
+msgstr ""
+
+#: includes/class-srsz-render.php:417
+msgid "With a ring"
+msgstr ""
+
+#: includes/class-srsz-render.php:420
+msgid "With thread"
+msgstr ""
+
+#: includes/class-srsz-admin.php:538
+msgid "Wording"
+msgstr ""
+
+#: includes/class-srsz-admin.php:699
+msgid "Works anywhere a shortcode does, including widgets and theme templates."
+msgstr ""
+
+#: includes/class-srsz-settings.php:133
+msgid "Wrap a strip of paper or a piece of thread around your finger, mark where the ends meet, then measure the length in millimetres. That number is your finger circumference; enter it in the thread tab."
+msgstr ""
+
+#: includes/class-srsz-render.php:483
+msgid "Wrap thread or a paper strip around your finger"
+msgstr ""
+
+#: includes/class-srsz-admin.php:105
+msgid "You do not have permission to manage these settings."
+msgstr ""
+
+#: includes/class-srsz-render.php:214
+msgid "Your browser is not at 100% zoom. Reset it so the circle matches real millimetres — on a phone pinch back out, on a desktop press Ctrl and 0."
+msgstr ""
+
+#: includes/class-srsz-settings.php:137
+msgid "Your browser reports the size of the screen in pixels and how densely those pixels are packed. From those two numbers the page works out how many pixels make a millimetre on your device and draws the circle at its true size. Keep the browser zoom at 100% so the result stays accurate."
+msgstr ""
+
+#. translators: %s: CSS pixels per millimetre.
+#: includes/class-srsz-render.php:866
+msgid "Your device is not in our list, so the size is worked out from the screen resolution: 1 mm is drawn as %s px. Use the thread method if the result looks off."
+msgstr ""
+
+#: includes/class-srsz-render.php:550
+msgid "Your ring size"
+msgstr ""
+
+#: includes/class-srsz-render.php:308
+#: includes/class-srsz-render.php:449
+msgid "Your size"
+msgstr ""
+
+#: includes/class-srsz-admin.php:730
+msgid "a URL"
+msgstr ""
+
+#: includes/class-srsz-admin.php:731
+msgid "a hex colour such as #6E1F32"
+msgstr ""
+
+#: includes/class-srsz-admin.php:732
+msgid "an extra CSS class"
+msgstr ""
+
+#: includes/class-srsz-admin.php:727
+#: includes/class-srsz-admin.php:728
+#: includes/class-srsz-admin.php:729
+msgid "any text"
+msgstr ""

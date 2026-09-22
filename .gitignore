@@ -1,0 +1,14 @@
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor noise
+.vscode/
+.idea/
+*.sublime-*
+
+# Local tooling
+node_modules/
+vendor/
+*.log

@@ -1,0 +1,31 @@
+/**
+ * Scale Ring Size — block editor preview chrome.
+ */
+
+.srsz-block-editor__hint {
+	margin: 0 0 12px;
+}
+
+.srsz-block-editor__preview {
+	position: relative;
+	border: 1px solid #e0e0e0;
+	border-radius: 4px;
+	padding: 16px;
+	background: #fff;
+}
+
+.srsz-block-editor__preview::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	cursor: pointer;
+}
+
+.srsz-block-editor__preview .components-placeholder,
+.srsz-block-editor__preview .components-spinner {
+	margin: 0 auto;
+}
+
+.srsz-block-editor__preview .srsz {
+	pointer-events: none;
+}
