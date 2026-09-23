@@ -2,7 +2,7 @@
 /**
  * Script and style registration.
  *
- * @package ScaleRingSize
+ * @package WSScaleRingSize
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -98,7 +98,7 @@ class SRSZ_Assets {
 		}
 
 		$content = (string) $post->post_content;
-		$needed  = has_block( 'scale-ring-size/ring-sizer', $post )
+		$needed  = has_block( 'ws-scale-ring-size/ring-sizer', $post )
 			|| has_shortcode( $content, SRSZ_Shortcode::TAG )
 			|| false !== strpos( $content, 'srsz_ring_sizer' );
 

@@ -1,4 +1,4 @@
-# Scale Ring Size
+# WS Scale Ring Size
 
 A WordPress ring sizer that draws a circle at its **true physical size** on the visitor's screen, so laying a ring on the glass actually gives the right answer.
 
@@ -47,7 +47,7 @@ Measured against real device specifications:
 Clone into your plugins directory, keeping the folder name:
 
 ```bash
-git clone git@github.com:hassantafreshi/scale-ring-size.git wp-content/plugins/scale-ring-size
+git clone git@github.com:hassantafreshi/scale-ring-size.git wp-content/plugins/ws-scale-ring-size
 ```
 
 Then activate it and open **Tools → Ring Sizer**.
@@ -58,16 +58,16 @@ Requires WordPress 6.1+ and PHP 7.4+. WooCommerce is optional.
 
 | Method | How |
 |---|---|
-| Block editor | Add the **Ring Sizer** block, in its own *Scale Ring Size* category |
+| Block editor | Add the **Ring Sizer** block, in its own *WS Scale Ring Size* category |
 | Elementor | Search the widget panel for **Ring Sizer** |
 | WPBakery | Add the **Ring Sizer** element |
-| Shortcode | `[scale_ring_size]` |
-| Template | `<?php echo do_shortcode( '[scale_ring_size]' ); ?>` |
+| Shortcode | `[ws_scale_ring_size]` |
+| Template | `<?php echo do_shortcode( '[ws_scale_ring_size]' ); ?>` |
 
 ### Shortcode attributes
 
 ```
-[scale_ring_size layout="compact" methods="ring" show_table="0" primary="#6E1F32"]
+[ws_scale_ring_size layout="compact" methods="ring" show_table="0" primary="#6E1F32"]
 ```
 
 | Attribute | Values |
@@ -151,7 +151,7 @@ No tracking, no external requests, no cookies, no browser storage. The measureme
 
 - No build step. The block is registered from `block.json` with plain JavaScript against the `wp.*` runtime globals, and `blocks/ring-sizer/index.asset.php` declares its dependencies by hand.
 - Prefix everything `srsz_` / `SRSZ_`. All output is escaped at the point of echo.
-- Translations live in `languages/`. The bundled Persian catalogue ships as `.l10n.php` (WordPress 6.5+) alongside the `.po`; the text domain path is registered on `WP_Textdomain_Registry`, so WordPress loads it just in time without `load_plugin_textdomain()`.
+- Translations are handled by [translate.wordpress.org](https://translate.wordpress.org/) once the plugin is hosted; no `.po`/`.mo`/`.l10n.php` files are bundled, and WordPress loads the generated language packs automatically since the text domain matches the plugin slug.
 - Strings with placeholders need a `/* translators: */` comment on the line above.
 
 ---

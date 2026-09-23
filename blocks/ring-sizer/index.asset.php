@@ -4,7 +4,7 @@
  *
  * Written by hand so the plugin ships without a build step.
  *
- * @package ScaleRingSize
+ * @package WSScaleRingSize
  */
 
 return array(

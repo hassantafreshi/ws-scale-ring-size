@@ -1,5 +1,5 @@
 /**
- * Scale Ring Size — front-end behaviour.
+ * WS Scale Ring Size — front-end behaviour.
  *
  * No dependencies. Every string is rendered by PHP; this file only works out
  * the screen's real pixel density, moves numbers around and toggles panels.

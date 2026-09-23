@@ -2,7 +2,7 @@
 /**
  * Elementor widget for the ring sizer.
  *
- * @package ScaleRingSize
+ * @package WSScaleRingSize
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -31,7 +31,7 @@ class SRSZ_Elementor_Widget extends \Elementor\Widget_Base {
 	 * @return string
 	 */
 	public function get_title() {
-		return __( 'Ring Sizer', 'scale-ring-size' );
+		return __( 'Ring Sizer', 'ws-scale-ring-size' );
 	}
 
 	/**
@@ -49,7 +49,7 @@ class SRSZ_Elementor_Widget extends \Elementor\Widget_Base {
 	 * @return array
 	 */
 	public function get_categories() {
-		return array( 'scale-ring-size', 'general' );
+		return array( 'ws-scale-ring-size', 'general' );
 	}
 
 	/**
@@ -88,7 +88,7 @@ class SRSZ_Elementor_Widget extends \Elementor\Widget_Base {
 		$this->start_controls_section(
 			'srsz_flow',
 			array(
-				'label' => __( 'Flow', 'scale-ring-size' ),
+				'label' => __( 'Flow', 'ws-scale-ring-size' ),
 				'tab'   => \Elementor\Controls_Manager::TAB_CONTENT,
 			)
 		);
@@ -96,23 +96,23 @@ class SRSZ_Elementor_Widget extends \Elementor\Widget_Base {
 		$this->add_control(
 			'layout',
 			array(
-				'label'   => __( 'Layout', 'scale-ring-size' ),
+				'label'   => __( 'Layout', 'ws-scale-ring-size' ),
 				'type'    => \Elementor\Controls_Manager::SELECT,
 				'default' => '',
 				'options' => array(
-					''        => __( 'Use global setting', 'scale-ring-size' ),
-					'stepper' => __( 'Guided steps', 'scale-ring-size' ),
-					'compact' => __( 'Measuring tool only', 'scale-ring-size' ),
+					''        => __( 'Use global setting', 'ws-scale-ring-size' ),
+					'stepper' => __( 'Guided steps', 'ws-scale-ring-size' ),
+					'compact' => __( 'Measuring tool only', 'ws-scale-ring-size' ),
 				),
 			)
 		);
 
 		$toggles = array(
-			'show_intro'  => __( 'Intro step', 'scale-ring-size' ),
-			'show_result' => __( 'Result step', 'scale-ring-size' ),
-			'show_table'  => __( 'Conversion table', 'scale-ring-size' ),
-			'show_tips'   => __( 'Tips', 'scale-ring-size' ),
-			'show_faq'    => __( 'FAQ', 'scale-ring-size' ),
+			'show_intro'  => __( 'Intro step', 'ws-scale-ring-size' ),
+			'show_result' => __( 'Result step', 'ws-scale-ring-size' ),
+			'show_table'  => __( 'Conversion table', 'ws-scale-ring-size' ),
+			'show_tips'   => __( 'Tips', 'ws-scale-ring-size' ),
+			'show_faq'    => __( 'FAQ', 'ws-scale-ring-size' ),
 		);
 
 		foreach ( $toggles as $key => $label ) {
@@ -123,9 +123,9 @@ class SRSZ_Elementor_Widget extends \Elementor\Widget_Base {
 					'type'    => \Elementor\Controls_Manager::SELECT,
 					'default' => '',
 					'options' => array(
-						''  => __( 'Use global setting', 'scale-ring-size' ),
-						'1' => __( 'Show', 'scale-ring-size' ),
-						'0' => __( 'Hide', 'scale-ring-size' ),
+						''  => __( 'Use global setting', 'ws-scale-ring-size' ),
+						'1' => __( 'Show', 'ws-scale-ring-size' ),
+						'0' => __( 'Hide', 'ws-scale-ring-size' ),
 					),
 				)
 			);
@@ -134,14 +134,14 @@ class SRSZ_Elementor_Widget extends \Elementor\Widget_Base {
 		$this->add_control(
 			'methods',
 			array(
-				'label'   => __( 'Measuring methods', 'scale-ring-size' ),
+				'label'   => __( 'Measuring methods', 'ws-scale-ring-size' ),
 				'type'    => \Elementor\Controls_Manager::SELECT,
 				'default' => '',
 				'options' => array(
-					''            => __( 'Use global setting', 'scale-ring-size' ),
-					'ring,thread' => __( 'Ring on screen and thread', 'scale-ring-size' ),
-					'ring'        => __( 'Ring on screen only', 'scale-ring-size' ),
-					'thread'      => __( 'Thread only', 'scale-ring-size' ),
+					''            => __( 'Use global setting', 'ws-scale-ring-size' ),
+					'ring,thread' => __( 'Ring on screen and thread', 'ws-scale-ring-size' ),
+					'ring'        => __( 'Ring on screen only', 'ws-scale-ring-size' ),
+					'thread'      => __( 'Thread only', 'ws-scale-ring-size' ),
 				),
 			)
 		);
@@ -151,7 +151,7 @@ class SRSZ_Elementor_Widget extends \Elementor\Widget_Base {
 		$this->start_controls_section(
 			'srsz_content',
 			array(
-				'label' => __( 'Content', 'scale-ring-size' ),
+				'label' => __( 'Content', 'ws-scale-ring-size' ),
 				'tab'   => \Elementor\Controls_Manager::TAB_CONTENT,
 			)
 		);
@@ -159,7 +159,7 @@ class SRSZ_Elementor_Widget extends \Elementor\Widget_Base {
 		$this->add_control(
 			'title',
 			array(
-				'label'       => __( 'Title', 'scale-ring-size' ),
+				'label'       => __( 'Title', 'ws-scale-ring-size' ),
 				'type'        => \Elementor\Controls_Manager::TEXT,
 				'label_block' => true,
 			)
@@ -168,7 +168,7 @@ class SRSZ_Elementor_Widget extends \Elementor\Widget_Base {
 		$this->add_control(
 			'subtitle',
 			array(
-				'label' => __( 'Subtitle', 'scale-ring-size' ),
+				'label' => __( 'Subtitle', 'ws-scale-ring-size' ),
 				'type'  => \Elementor\Controls_Manager::TEXTAREA,
 			)
 		);
@@ -176,7 +176,7 @@ class SRSZ_Elementor_Widget extends \Elementor\Widget_Base {
 		$this->add_control(
 			'cta_text',
 			array(
-				'label'       => __( 'Button label', 'scale-ring-size' ),
+				'label'       => __( 'Button label', 'ws-scale-ring-size' ),
 				'type'        => \Elementor\Controls_Manager::TEXT,
 				'label_block' => true,
 			)
@@ -185,7 +185,7 @@ class SRSZ_Elementor_Widget extends \Elementor\Widget_Base {
 		$this->add_control(
 			'cta_url',
 			array(
-				'label'       => __( 'Button link', 'scale-ring-size' ),
+				'label'       => __( 'Button link', 'ws-scale-ring-size' ),
 				'type'        => \Elementor\Controls_Manager::URL,
 				'label_block' => true,
 			)
@@ -196,7 +196,7 @@ class SRSZ_Elementor_Widget extends \Elementor\Widget_Base {
 		$this->start_controls_section(
 			'srsz_style',
 			array(
-				'label' => __( 'Style', 'scale-ring-size' ),
+				'label' => __( 'Style', 'ws-scale-ring-size' ),
 				'tab'   => \Elementor\Controls_Manager::TAB_STYLE,
 			)
 		);
@@ -204,9 +204,9 @@ class SRSZ_Elementor_Widget extends \Elementor\Widget_Base {
 		$this->add_control(
 			'primary',
 			array(
-				'label'       => __( 'Accent colour', 'scale-ring-size' ),
+				'label'       => __( 'Accent colour', 'ws-scale-ring-size' ),
 				'type'        => \Elementor\Controls_Manager::COLOR,
-				'description' => __( 'Leave empty to use the colour set under Tools → Ring Sizer.', 'scale-ring-size' ),
+				'description' => __( 'Leave empty to use the colour set under Tools → Ring Sizer.', 'ws-scale-ring-size' ),
 			)
 		);
 

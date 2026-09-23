@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name:       Scale Ring Size
+ * Plugin Name:       WS Scale Ring Size
  * Plugin URI:        https://tafreshi.art/scale-ring-size/
  * Description:       A self-calibrating on-screen ring sizer. It reads the screen size and pixel density from the device, draws the circle at its true physical size, and lets visitors measure with a ring or a piece of thread. Ships Gutenberg, Elementor and WPBakery elements plus product-aware JSON-LD schema.
  * Version:           1.0.0
@@ -10,10 +10,10 @@
  * Author URI:        https://tafreshi.art
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
- * Text Domain:       scale-ring-size
+ * Text Domain:       ws-scale-ring-size
  * Domain Path:       /languages
  *
- * @package ScaleRingSize
+ * @package WSScaleRingSize
  */
 
 defined( 'ABSPATH' ) || exit;

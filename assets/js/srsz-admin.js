@@ -1,5 +1,5 @@
 /**
- * Scale Ring Size — settings screen behaviour.
+ * WS Scale Ring Size — settings screen behaviour.
  *
  * Tabs, colour pickers, paired slider/number inputs, the FAQ repeater and the
  * live preview that rewrites custom properties on the rendered sizer.

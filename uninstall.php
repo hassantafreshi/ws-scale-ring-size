@@ -2,7 +2,7 @@
 /**
  * Removes every trace of the plugin.
  *
- * @package ScaleRingSize
+ * @package WSScaleRingSize
  */
 
 defined( 'WP_UNINSTALL_PLUGIN' ) || exit;

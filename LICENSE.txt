@@ -1,4 +1,4 @@
-Scale Ring Size
+WS Scale Ring Size
 Copyright (C) 2026 tafreshi.art
 
 This program is free software; you can redistribute it and/or modify it under

@@ -2,7 +2,7 @@
 /**
  * Front-end markup for the ring sizer.
  *
- * @package ScaleRingSize
+ * @package WSScaleRingSize
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -211,7 +211,7 @@ class SRSZ_Render {
 				<div class="srsz__alerts" data-srsz-alerts>
 					<?php if ( ! empty( $flow['zoom_warning'] ) ) : ?>
 						<p class="srsz__alert srsz__alert--warn" data-srsz-zoom hidden>
-							<?php echo esc_html__( 'Your browser is not at 100% zoom. Reset it so the circle matches real millimetres — on a phone pinch back out, on a desktop press Ctrl and 0.', 'scale-ring-size' ); ?>
+							<?php echo esc_html__( 'Your browser is not at 100% zoom. Reset it so the circle matches real millimetres — on a phone pinch back out, on a desktop press Ctrl and 0.', 'ws-scale-ring-size' ); ?>
 						</p>
 					<?php endif; ?>
 				</div>
@@ -303,9 +303,9 @@ class SRSZ_Render {
 	 */
 	protected function panel_label( $panel ) {
 		$labels = array(
-			'intro'   => __( 'How it works', 'scale-ring-size' ),
-			'measure' => __( 'Measure', 'scale-ring-size' ),
-			'result'  => __( 'Your size', 'scale-ring-size' ),
+			'intro'   => __( 'How it works', 'ws-scale-ring-size' ),
+			'measure' => __( 'Measure', 'ws-scale-ring-size' ),
+			'result'  => __( 'Your size', 'ws-scale-ring-size' ),
 		);
 
 		return isset( $labels[ $panel ] ) ? $labels[ $panel ] : $panel;
@@ -318,8 +318,8 @@ class SRSZ_Render {
 	 * @return void
 	 */
 	protected function head( $config ) {
-		$title    = '' !== $config['content']['title'] ? $config['content']['title'] : __( 'Find your ring size with your phone', 'scale-ring-size' );
-		$subtitle = '' !== $config['content']['subtitle'] ? $config['content']['subtitle'] : __( 'The page sizes itself to your screen automatically. Lay a ring you already own on the circle, or measure your finger with a piece of thread.', 'scale-ring-size' );
+		$title    = '' !== $config['content']['title'] ? $config['content']['title'] : __( 'Find your ring size with your phone', 'ws-scale-ring-size' );
+		$subtitle = '' !== $config['content']['subtitle'] ? $config['content']['subtitle'] : __( 'The page sizes itself to your screen automatically. Lay a ring you already own on the circle, or measure your finger with a piece of thread.', 'ws-scale-ring-size' );
 
 		if ( '' === trim( $title ) && '' === trim( $subtitle ) ) {
 			return;
@@ -345,16 +345,16 @@ class SRSZ_Render {
 	protected function panel_intro( $config ) {
 		$steps = array(
 			array(
-				'title' => __( 'Find a ring that already fits', 'scale-ring-size' ),
-				'text'  => __( 'One you wear on the finger you are buying for. The page sizes itself to your screen on its own, so there is nothing to set up.', 'scale-ring-size' ),
+				'title' => __( 'Find a ring that already fits', 'ws-scale-ring-size' ),
+				'text'  => __( 'One you wear on the finger you are buying for. The page sizes itself to your screen on its own, so there is nothing to set up.', 'ws-scale-ring-size' ),
 			),
 			array(
-				'title' => __( 'Put a ring on the circle', 'scale-ring-size' ),
-				'text'  => __( 'Lay your phone flat on a table and place a ring that fits the right finger on top of the circle.', 'scale-ring-size' ),
+				'title' => __( 'Put a ring on the circle', 'ws-scale-ring-size' ),
+				'text'  => __( 'Lay your phone flat on a table and place a ring that fits the right finger on top of the circle.', 'ws-scale-ring-size' ),
 			),
 			array(
-				'title' => __( 'Shrink the circle to the inner edge', 'scale-ring-size' ),
-				'text'  => __( 'When the outline disappears exactly under the inside edge of the band, the number on screen is your size.', 'scale-ring-size' ),
+				'title' => __( 'Shrink the circle to the inner edge', 'ws-scale-ring-size' ),
+				'text'  => __( 'When the outline disappears exactly under the inside edge of the band, the number on screen is your size.', 'ws-scale-ring-size' ),
 			),
 		);
 		?>
@@ -375,18 +375,18 @@ class SRSZ_Render {
 			<div class="srsz__col srsz__col--aside">
 				<div class="srsz__figure">
 					<?php $this->illustration(); ?>
-					<p class="srsz__figure-caption"><?php echo esc_html__( 'Place the ring on the circle, then shrink the circle until it hides underneath.', 'scale-ring-size' ); ?></p>
+					<p class="srsz__figure-caption"><?php echo esc_html__( 'Place the ring on the circle, then shrink the circle until it hides underneath.', 'ws-scale-ring-size' ); ?></p>
 				</div>
 			</div>
 		</div>
 
 		<div class="srsz__actions">
 			<button type="button" class="srsz__btn srsz__btn--primary" data-srsz-next>
-				<?php echo esc_html__( 'Start measuring', 'scale-ring-size' ); ?>
+				<?php echo esc_html__( 'Start measuring', 'ws-scale-ring-size' ); ?>
 			</button>
 			<?php if ( in_array( 'thread', $config['flow']['methods'], true ) ) : ?>
 				<button type="button" class="srsz__btn srsz__btn--link" data-srsz-goto="measure" data-srsz-method="thread">
-					<?php echo esc_html__( 'I have no ring — measure with thread', 'scale-ring-size' ); ?>
+					<?php echo esc_html__( 'I have no ring — measure with thread', 'ws-scale-ring-size' ); ?>
 				</button>
 			<?php endif; ?>
 		</div>
@@ -412,12 +412,12 @@ class SRSZ_Render {
 		$thread_tab = $thread_id . '-tab';
 		?>
 		<?php if ( $tabbed ) : ?>
-			<div class="srsz__tabs" role="tablist" aria-label="<?php esc_attr_e( 'Measuring method', 'scale-ring-size' ); ?>">
+			<div class="srsz__tabs" role="tablist" aria-label="<?php esc_attr_e( 'Measuring method', 'ws-scale-ring-size' ); ?>">
 				<button type="button" class="srsz__tab" role="tab" id="<?php echo esc_attr( $ring_tab ); ?>" aria-controls="<?php echo esc_attr( $ring_id ); ?>" data-srsz-tab="ring" aria-selected="<?php echo 'ring' === $flow['default_method'] ? 'true' : 'false'; ?>">
-					<?php echo esc_html__( 'With a ring', 'scale-ring-size' ); ?>
+					<?php echo esc_html__( 'With a ring', 'ws-scale-ring-size' ); ?>
 				</button>
 				<button type="button" class="srsz__tab" role="tab" id="<?php echo esc_attr( $thread_tab ); ?>" aria-controls="<?php echo esc_attr( $thread_id ); ?>" data-srsz-tab="thread" aria-selected="<?php echo 'thread' === $flow['default_method'] ? 'true' : 'false'; ?>">
-					<?php echo esc_html__( 'With thread', 'scale-ring-size' ); ?>
+					<?php echo esc_html__( 'With thread', 'ws-scale-ring-size' ); ?>
 				</button>
 			</div>
 		<?php endif; ?>
@@ -440,16 +440,16 @@ class SRSZ_Render {
 									max="<?php echo esc_attr( $config['sizing']['max_mm'] ); ?>"
 									step="<?php echo esc_attr( $config['sizing']['step_mm'] ); ?>"
 									value="<?php echo esc_attr( $config['sizing']['default_mm'] ); ?>"
-									aria-label="<?php esc_attr_e( 'Ring inner circumference', 'scale-ring-size' ); ?>">
+									aria-label="<?php esc_attr_e( 'Ring inner circumference', 'ws-scale-ring-size' ); ?>">
 							</div>
 
 							<div class="srsz__readout">
-								<button type="button" class="srsz__icon-btn" data-srsz-mm-step="-1" aria-label="<?php esc_attr_e( 'Smaller', 'scale-ring-size' ); ?>">&minus;</button>
+								<button type="button" class="srsz__icon-btn" data-srsz-mm-step="-1" aria-label="<?php esc_attr_e( 'Smaller', 'ws-scale-ring-size' ); ?>">&minus;</button>
 								<div class="srsz__readout-main">
-									<span class="srsz__readout-label"><?php echo esc_html__( 'Your size', 'scale-ring-size' ); ?></span>
+									<span class="srsz__readout-label"><?php echo esc_html__( 'Your size', 'ws-scale-ring-size' ); ?></span>
 									<output class="srsz__readout-value" data-srsz-out="size" aria-live="polite"></output>
 								</div>
-								<button type="button" class="srsz__icon-btn" data-srsz-mm-step="1" aria-label="<?php esc_attr_e( 'Larger', 'scale-ring-size' ); ?>">+</button>
+								<button type="button" class="srsz__icon-btn" data-srsz-mm-step="1" aria-label="<?php esc_attr_e( 'Larger', 'ws-scale-ring-size' ); ?>">+</button>
 							</div>
 
 							<p class="srsz__note" data-srsz-out="dims"></p>
@@ -460,12 +460,12 @@ class SRSZ_Render {
 						<div class="srsz__screen-panel" data-srsz-screen>
 							<p class="srsz__screen-title">
 								<span class="srsz__screen-dot" aria-hidden="true"></span>
-								<span data-srsz-out="screen-title"><?php echo esc_html__( 'Screen detected automatically', 'scale-ring-size' ); ?></span>
+								<span data-srsz-out="screen-title"><?php echo esc_html__( 'Screen detected automatically', 'ws-scale-ring-size' ); ?></span>
 							</p>
 							<p class="srsz__note" data-srsz-out="ppmm"></p>
 						</div>
 						<p class="srsz__hint">
-							<?php echo esc_html__( 'Lay the phone flat and rest the ring on the circle without pressing. Looking at the screen from an angle skews the result.', 'scale-ring-size' ); ?>
+							<?php echo esc_html__( 'Lay the phone flat and rest the ring on the circle without pressing. Looking at the screen from an angle skews the result.', 'ws-scale-ring-size' ); ?>
 						</p>
 					</div>
 				</div>
@@ -480,22 +480,22 @@ class SRSZ_Render {
 							<li class="srsz__howto-item">
 								<span class="srsz__howto-num" aria-hidden="true"><?php echo esc_html( number_format_i18n( 1 ) ); ?></span>
 								<span class="srsz__howto-body">
-									<strong class="srsz__howto-title"><?php echo esc_html__( 'Wrap thread or a paper strip around your finger', 'scale-ring-size' ); ?></strong>
-									<span class="srsz__howto-text"><?php echo esc_html__( 'Snug but not tight — it has to slide over the knuckle.', 'scale-ring-size' ); ?></span>
+									<strong class="srsz__howto-title"><?php echo esc_html__( 'Wrap thread or a paper strip around your finger', 'ws-scale-ring-size' ); ?></strong>
+									<span class="srsz__howto-text"><?php echo esc_html__( 'Snug but not tight — it has to slide over the knuckle.', 'ws-scale-ring-size' ); ?></span>
 								</span>
 							</li>
 							<li class="srsz__howto-item">
 								<span class="srsz__howto-num" aria-hidden="true"><?php echo esc_html( number_format_i18n( 2 ) ); ?></span>
 								<span class="srsz__howto-body">
-									<strong class="srsz__howto-title"><?php echo esc_html__( 'Mark where the ends overlap', 'scale-ring-size' ); ?></strong>
-									<span class="srsz__howto-text"><?php echo esc_html__( 'Draw a line across the overlap with a pen.', 'scale-ring-size' ); ?></span>
+									<strong class="srsz__howto-title"><?php echo esc_html__( 'Mark where the ends overlap', 'ws-scale-ring-size' ); ?></strong>
+									<span class="srsz__howto-text"><?php echo esc_html__( 'Draw a line across the overlap with a pen.', 'ws-scale-ring-size' ); ?></span>
 								</span>
 							</li>
 							<li class="srsz__howto-item">
 								<span class="srsz__howto-num" aria-hidden="true"><?php echo esc_html( number_format_i18n( 3 ) ); ?></span>
 								<span class="srsz__howto-body">
-									<strong class="srsz__howto-title"><?php echo esc_html__( 'Measure the length with a ruler', 'scale-ring-size' ); ?></strong>
-									<span class="srsz__howto-text"><?php echo esc_html__( 'That length in millimetres is your finger circumference.', 'scale-ring-size' ); ?></span>
+									<strong class="srsz__howto-title"><?php echo esc_html__( 'Measure the length with a ruler', 'ws-scale-ring-size' ); ?></strong>
+									<span class="srsz__howto-text"><?php echo esc_html__( 'That length in millimetres is your finger circumference.', 'ws-scale-ring-size' ); ?></span>
 								</span>
 							</li>
 						</ol>
@@ -504,7 +504,7 @@ class SRSZ_Render {
 						<?php $thread_field = wp_unique_id( 'srsz-thread-field-' ); ?>
 						<div class="srsz__thread-card">
 							<label class="srsz__label" for="<?php echo esc_attr( $thread_field ); ?>">
-								<?php echo esc_html__( 'Finger circumference (mm)', 'scale-ring-size' ); ?>
+								<?php echo esc_html__( 'Finger circumference (mm)', 'ws-scale-ring-size' ); ?>
 							</label>
 							<input type="number" class="srsz__input" id="<?php echo esc_attr( $thread_field ); ?>" data-srsz-thread-input inputmode="decimal"
 								min="<?php echo esc_attr( $config['sizing']['min_mm'] ); ?>"
@@ -512,7 +512,7 @@ class SRSZ_Render {
 								step="<?php echo esc_attr( $config['sizing']['step_mm'] ); ?>"
 								value="<?php echo esc_attr( $config['sizing']['default_mm'] ); ?>">
 							<div class="srsz__readout srsz__readout--stacked">
-								<span class="srsz__readout-label"><?php echo esc_html__( 'Matching size', 'scale-ring-size' ); ?></span>
+								<span class="srsz__readout-label"><?php echo esc_html__( 'Matching size', 'ws-scale-ring-size' ); ?></span>
 								<output class="srsz__readout-value" data-srsz-out="size" aria-live="polite"></output>
 								<p class="srsz__note" data-srsz-out="dims"></p>
 							</div>
@@ -525,7 +525,7 @@ class SRSZ_Render {
 		<?php if ( ! empty( $flow['show_result'] ) ) : ?>
 			<div class="srsz__actions">
 				<button type="button" class="srsz__btn srsz__btn--primary" data-srsz-next>
-					<?php echo esc_html__( 'See my size', 'scale-ring-size' ); ?>
+					<?php echo esc_html__( 'See my size', 'ws-scale-ring-size' ); ?>
 				</button>
 			</div>
 		<?php elseif ( ! empty( $config['content']['cta_enable'] ) && '' !== $config['content']['cta_url'] ) : ?>
@@ -547,7 +547,7 @@ class SRSZ_Render {
 		$labels  = SRSZ_Sizes::short_labels();
 		?>
 		<div class="srsz__result">
-			<p class="srsz__result-label"><?php echo esc_html__( 'Your ring size', 'scale-ring-size' ); ?></p>
+			<p class="srsz__result-label"><?php echo esc_html__( 'Your ring size', 'ws-scale-ring-size' ); ?></p>
 			<output class="srsz__result-value" data-srsz-out="size" aria-live="polite"></output>
 			<p class="srsz__note" data-srsz-out="dims"></p>
 
@@ -565,7 +565,7 @@ class SRSZ_Render {
 					<?php $this->cta( $config ); ?>
 				<?php endif; ?>
 				<button type="button" class="srsz__btn srsz__btn--link" data-srsz-goto="measure">
-					<?php echo esc_html__( 'Measure again', 'scale-ring-size' ); ?>
+					<?php echo esc_html__( 'Measure again', 'ws-scale-ring-size' ); ?>
 				</button>
 			</div>
 		</div>
@@ -579,7 +579,7 @@ class SRSZ_Render {
 	 * @return void
 	 */
 	protected function cta( $config ) {
-		$text = '' !== $config['content']['cta_text'] ? $config['content']['cta_text'] : __( 'Browse rings in this size', 'scale-ring-size' );
+		$text = '' !== $config['content']['cta_text'] ? $config['content']['cta_text'] : __( 'Browse rings in this size', 'ws-scale-ring-size' );
 		$url  = $config['content']['cta_url'];
 
 		if ( '' === $url ) {
@@ -610,7 +610,7 @@ class SRSZ_Render {
 		if ( '' !== $config['content']['credit_text'] ) {
 			$text = $config['content']['credit_text'];
 		} else {
-			$text = __( 'Ring sizer by Scale Ring Size', 'scale-ring-size' );
+			$text = __( 'Ring sizer by WS Scale Ring Size', 'ws-scale-ring-size' );
 		}
 		?>
 		<p class="srsz__credit">
@@ -638,7 +638,7 @@ class SRSZ_Render {
 		$rows    = SRSZ_Sizes::table_rows( $sizing['min_mm'], $sizing['max_mm'], $sizing['table_step'] );
 		?>
 		<section class="srsz__section srsz__section--table">
-			<h3 class="srsz__section-title"><?php echo esc_html__( 'Ring size conversion table', 'scale-ring-size' ); ?></h3>
+			<h3 class="srsz__section-title"><?php echo esc_html__( 'Ring size conversion table', 'ws-scale-ring-size' ); ?></h3>
 			<div class="srsz__table-wrap">
 				<table class="srsz__table">
 					<thead>
@@ -646,8 +646,8 @@ class SRSZ_Render {
 							<?php foreach ( $systems as $system ) : ?>
 								<th scope="col"><?php echo esc_html( isset( $labels[ $system ] ) ? $labels[ $system ] : $system ); ?></th>
 							<?php endforeach; ?>
-							<th scope="col"><?php echo esc_html__( 'Inner diameter (mm)', 'scale-ring-size' ); ?></th>
-							<th scope="col"><?php echo esc_html__( 'Circumference (mm)', 'scale-ring-size' ); ?></th>
+							<th scope="col"><?php echo esc_html__( 'Inner diameter (mm)', 'ws-scale-ring-size' ); ?></th>
+							<th scope="col"><?php echo esc_html__( 'Circumference (mm)', 'ws-scale-ring-size' ); ?></th>
 						</tr>
 					</thead>
 					<tbody>
@@ -676,20 +676,20 @@ class SRSZ_Render {
 	protected function section_tips( $config ) {
 		$tips = array(
 			array(
-				'title' => __( 'Measure at the end of the day', 'scale-ring-size' ),
-				'text'  => __( 'Fingers are smaller in the morning and in the cold, and a little larger in the evening.', 'scale-ring-size' ),
+				'title' => __( 'Measure at the end of the day', 'ws-scale-ring-size' ),
+				'text'  => __( 'Fingers are smaller in the morning and in the cold, and a little larger in the evening.', 'ws-scale-ring-size' ),
 			),
 			array(
-				'title' => __( 'Between two sizes? Take the larger one', 'scale-ring-size' ),
-				'text'  => __( 'Especially if your knuckle is wide or the band is broad.', 'scale-ring-size' ),
+				'title' => __( 'Between two sizes? Take the larger one', 'ws-scale-ring-size' ),
+				'text'  => __( 'Especially if your knuckle is wide or the band is broad.', 'ws-scale-ring-size' ),
 			),
 			array(
-				'title' => __( 'Wide bands run tight', 'scale-ring-size' ),
-				'text'  => __( 'For a band wider than about 6 mm, go up half a size.', 'scale-ring-size' ),
+				'title' => __( 'Wide bands run tight', 'ws-scale-ring-size' ),
+				'text'  => __( 'For a band wider than about 6 mm, go up half a size.', 'ws-scale-ring-size' ),
 			),
 			array(
-				'title' => __( 'Keep the browser at 100%', 'scale-ring-size' ),
-				'text'  => __( 'The circle is drawn in real millimetres at 100% zoom. Zooming in or out changes what you see on the glass.', 'scale-ring-size' ),
+				'title' => __( 'Keep the browser at 100%', 'ws-scale-ring-size' ),
+				'text'  => __( 'The circle is drawn in real millimetres at 100% zoom. Zooming in or out changes what you see on the glass.', 'ws-scale-ring-size' ),
 			),
 		);
 
@@ -701,7 +701,7 @@ class SRSZ_Render {
 		$tips = apply_filters( 'srsz_tips', $tips );
 		?>
 		<section class="srsz__section srsz__section--tips">
-			<h3 class="srsz__section-title"><?php echo esc_html__( 'Tips for an accurate measurement', 'scale-ring-size' ); ?></h3>
+			<h3 class="srsz__section-title"><?php echo esc_html__( 'Tips for an accurate measurement', 'ws-scale-ring-size' ); ?></h3>
 			<div class="srsz__tips">
 				<?php foreach ( $tips as $tip ) : ?>
 					<div class="srsz__tip">
@@ -728,7 +728,7 @@ class SRSZ_Render {
 		}
 		?>
 		<section class="srsz__section srsz__section--faq">
-			<h3 class="srsz__section-title"><?php echo esc_html__( 'Frequently asked questions', 'scale-ring-size' ); ?></h3>
+			<h3 class="srsz__section-title"><?php echo esc_html__( 'Frequently asked questions', 'ws-scale-ring-size' ); ?></h3>
 			<div class="srsz__faq">
 				<?php foreach ( $items as $item ) : ?>
 					<details class="srsz__disclosure">
@@ -750,7 +750,7 @@ class SRSZ_Render {
 	 */
 	protected function illustration() {
 		?>
-		<svg class="srsz__illustration" viewBox="0 0 220 200" role="img" aria-label="<?php esc_attr_e( 'Animation: a ring is placed on the on-screen circle and the circle shrinks to match it', 'scale-ring-size' ); ?>">
+		<svg class="srsz__illustration" viewBox="0 0 220 200" role="img" aria-label="<?php esc_attr_e( 'Animation: a ring is placed on the on-screen circle and the circle shrinks to match it', 'ws-scale-ring-size' ); ?>">
 			<rect x="46" y="8" width="128" height="184" rx="16" class="srsz__ill-phone" />
 			<rect x="94" y="14" width="32" height="5" rx="2.5" class="srsz__ill-speaker" />
 			<circle cx="110" cy="104" r="34" class="srsz__ill-target" />
@@ -857,17 +857,17 @@ class SRSZ_Render {
 			'onUnknown'   => $config['flow']['unknown_device'],
 			'i18n'        => array(
 				/* translators: 1: inner diameter in millimetres, 2: inner circumference in millimetres. */
-				'dims'          => __( 'Inner diameter %1$s mm · circumference %2$s mm', 'scale-ring-size' ),
-				'matched'       => __( 'Screen detected automatically', 'scale-ring-size' ),
-				'estimated'     => __( 'Screen size estimated', 'scale-ring-size' ),
+				'dims'          => __( 'Inner diameter %1$s mm · circumference %2$s mm', 'ws-scale-ring-size' ),
+				'matched'       => __( 'Screen detected automatically', 'ws-scale-ring-size' ),
+				'estimated'     => __( 'Screen size estimated', 'ws-scale-ring-size' ),
 				/* translators: 1: kind of device, such as Phone or Tablet, 2: screen density in pixels per inch, 3: CSS pixels per millimetre. */
-				'ppmmMatched'   => __( '%1$s screen, %2$s pixels per inch — 1 mm is drawn as %3$s px.', 'scale-ring-size' ),
+				'ppmmMatched'   => __( '%1$s screen, %2$s pixels per inch — 1 mm is drawn as %3$s px.', 'ws-scale-ring-size' ),
 				/* translators: %s: CSS pixels per millimetre. */
-				'ppmmEstimated' => __( 'Your device is not in our list, so the size is worked out from the screen resolution: 1 mm is drawn as %s px. Use the thread method if the result looks off.', 'scale-ring-size' ),
-				'unknownThread' => __( 'We cannot size the circle reliably on this device, so use the thread method below.', 'scale-ring-size' ),
-				'classPhone'    => __( 'Phone', 'scale-ring-size' ),
-				'classTablet'   => __( 'Tablet', 'scale-ring-size' ),
-				'classDesktop'  => __( 'Desktop', 'scale-ring-size' ),
+				'ppmmEstimated' => __( 'Your device is not in our list, so the size is worked out from the screen resolution: 1 mm is drawn as %s px. Use the thread method if the result looks off.', 'ws-scale-ring-size' ),
+				'unknownThread' => __( 'We cannot size the circle reliably on this device, so use the thread method below.', 'ws-scale-ring-size' ),
+				'classPhone'    => __( 'Phone', 'ws-scale-ring-size' ),
+				'classTablet'   => __( 'Tablet', 'ws-scale-ring-size' ),
+				'classDesktop'  => __( 'Desktop', 'ws-scale-ring-size' ),
 			),
 		);
 	}

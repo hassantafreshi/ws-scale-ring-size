@@ -1,5 +1,5 @@
 /**
- * Scale Ring Size — block editor registration.
+ * WS Scale Ring Size — block editor registration.
  *
  * Written against the runtime globals so the plugin ships without a build step.
  */
@@ -21,9 +21,9 @@
 	var ServerSideRender = serverSideRender;
 
 	var inherit = [
-		{ label: __( 'Use global setting', 'scale-ring-size' ), value: '' },
-		{ label: __( 'Show', 'scale-ring-size' ), value: '1' },
-		{ label: __( 'Hide', 'scale-ring-size' ), value: '0' }
+		{ label: __( 'Use global setting', 'ws-scale-ring-size' ), value: '' },
+		{ label: __( 'Show', 'ws-scale-ring-size' ), value: '1' },
+		{ label: __( 'Hide', 'ws-scale-ring-size' ), value: '0' }
 	];
 
 	/**
@@ -52,7 +52,7 @@
 		} );
 	}
 
-	blocks.registerBlockType( 'scale-ring-size/ring-sizer', {
+	blocks.registerBlockType( 'ws-scale-ring-size/ring-sizer', {
 		edit: function ( props ) {
 			var attributes = props.attributes;
 			var setAttributes = props.setAttributes;
@@ -64,51 +64,51 @@
 
 				el(
 					PanelBody,
-					{ title: __( 'Flow', 'scale-ring-size' ), initialOpen: true },
+					{ title: __( 'Flow', 'ws-scale-ring-size' ), initialOpen: true },
 					el( SelectControl, {
-						label: __( 'Layout', 'scale-ring-size' ),
+						label: __( 'Layout', 'ws-scale-ring-size' ),
 						value: attributes.layout,
 						__nextHasNoMarginBottom: true,
 						options: [
-							{ label: __( 'Use global setting', 'scale-ring-size' ), value: '' },
-							{ label: __( 'Guided steps', 'scale-ring-size' ), value: 'stepper' },
-							{ label: __( 'Measuring tool only', 'scale-ring-size' ), value: 'compact' }
+							{ label: __( 'Use global setting', 'ws-scale-ring-size' ), value: '' },
+							{ label: __( 'Guided steps', 'ws-scale-ring-size' ), value: 'stepper' },
+							{ label: __( 'Measuring tool only', 'ws-scale-ring-size' ), value: 'compact' }
 						],
 						onChange: function ( value ) {
 							setAttributes( { layout: value } );
 						}
 					} ),
 					el( SelectControl, {
-						label: __( 'Measuring methods', 'scale-ring-size' ),
+						label: __( 'Measuring methods', 'ws-scale-ring-size' ),
 						value: attributes.methods,
 						__nextHasNoMarginBottom: true,
 						options: [
-							{ label: __( 'Use global setting', 'scale-ring-size' ), value: '' },
-							{ label: __( 'Ring on screen and thread', 'scale-ring-size' ), value: 'ring,thread' },
-							{ label: __( 'Ring on screen only', 'scale-ring-size' ), value: 'ring' },
-							{ label: __( 'Thread only', 'scale-ring-size' ), value: 'thread' }
+							{ label: __( 'Use global setting', 'ws-scale-ring-size' ), value: '' },
+							{ label: __( 'Ring on screen and thread', 'ws-scale-ring-size' ), value: 'ring,thread' },
+							{ label: __( 'Ring on screen only', 'ws-scale-ring-size' ), value: 'ring' },
+							{ label: __( 'Thread only', 'ws-scale-ring-size' ), value: 'thread' }
 						],
 						onChange: function ( value ) {
 							setAttributes( { methods: value } );
 						}
 					} ),
-					toggle( props, 'showIntro', __( 'Intro step', 'scale-ring-size' ) ),
-					toggle( props, 'showResult', __( 'Result step', 'scale-ring-size' ) )
+					toggle( props, 'showIntro', __( 'Intro step', 'ws-scale-ring-size' ) ),
+					toggle( props, 'showResult', __( 'Result step', 'ws-scale-ring-size' ) )
 				),
 
 				el(
 					PanelBody,
-					{ title: __( 'Extra sections', 'scale-ring-size' ), initialOpen: false },
-					toggle( props, 'showTable', __( 'Conversion table', 'scale-ring-size' ) ),
-					toggle( props, 'showTips', __( 'Tips', 'scale-ring-size' ) ),
-					toggle( props, 'showFaq', __( 'FAQ', 'scale-ring-size' ) )
+					{ title: __( 'Extra sections', 'ws-scale-ring-size' ), initialOpen: false },
+					toggle( props, 'showTable', __( 'Conversion table', 'ws-scale-ring-size' ) ),
+					toggle( props, 'showTips', __( 'Tips', 'ws-scale-ring-size' ) ),
+					toggle( props, 'showFaq', __( 'FAQ', 'ws-scale-ring-size' ) )
 				),
 
 				el(
 					PanelBody,
-					{ title: __( 'Content', 'scale-ring-size' ), initialOpen: false },
+					{ title: __( 'Content', 'ws-scale-ring-size' ), initialOpen: false },
 					el( TextControl, {
-						label: __( 'Title', 'scale-ring-size' ),
+						label: __( 'Title', 'ws-scale-ring-size' ),
 						value: attributes.title,
 						__nextHasNoMarginBottom: true,
 						onChange: function ( value ) {
@@ -116,7 +116,7 @@
 						}
 					} ),
 					el( TextareaControl, {
-						label: __( 'Subtitle', 'scale-ring-size' ),
+						label: __( 'Subtitle', 'ws-scale-ring-size' ),
 						value: attributes.subtitle,
 						__nextHasNoMarginBottom: true,
 						onChange: function ( value ) {
@@ -124,7 +124,7 @@
 						}
 					} ),
 					el( TextControl, {
-						label: __( 'Button label', 'scale-ring-size' ),
+						label: __( 'Button label', 'ws-scale-ring-size' ),
 						value: attributes.ctaText,
 						__nextHasNoMarginBottom: true,
 						onChange: function ( value ) {
@@ -132,7 +132,7 @@
 						}
 					} ),
 					el( TextControl, {
-						label: __( 'Button link', 'scale-ring-size' ),
+						label: __( 'Button link', 'ws-scale-ring-size' ),
 						type: 'url',
 						value: attributes.ctaUrl,
 						__nextHasNoMarginBottom: true,
@@ -144,12 +144,12 @@
 
 				el(
 					PanelBody,
-					{ title: __( 'Colour', 'scale-ring-size' ), initialOpen: false },
+					{ title: __( 'Colour', 'ws-scale-ring-size' ), initialOpen: false },
 					el(
 						BaseControl,
 						{
-							label: __( 'Accent colour', 'scale-ring-size' ),
-							help: __( 'Leave unset to use the colour from Tools → Ring Sizer.', 'scale-ring-size' ),
+							label: __( 'Accent colour', 'ws-scale-ring-size' ),
+							help: __( 'Leave unset to use the colour from Tools → Ring Sizer.', 'ws-scale-ring-size' ),
 							__nextHasNoMarginBottom: true
 						},
 						el( ColorPalette, {
@@ -166,7 +166,7 @@
 				'div',
 				{ className: 'srsz-block-editor__preview' },
 				el( ServerSideRender, {
-					block: 'scale-ring-size/ring-sizer',
+					block: 'ws-scale-ring-size/ring-sizer',
 					attributes: attributes
 				} )
 			);
@@ -174,7 +174,7 @@
 			var hint = el(
 				Notice,
 				{ status: 'info', isDismissible: false, className: 'srsz-block-editor__hint' },
-				__( 'Measuring is interactive on the published page, where the sizer reads the real screen density.', 'scale-ring-size' )
+				__( 'Measuring is interactive on the published page, where the sizer reads the real screen density.', 'ws-scale-ring-size' )
 			);
 
 			return el(

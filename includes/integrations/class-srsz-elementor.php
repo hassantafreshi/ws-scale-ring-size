@@ -2,7 +2,7 @@
 /**
  * Elementor integration.
  *
- * @package ScaleRingSize
+ * @package WSScaleRingSize
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -34,9 +34,9 @@ class SRSZ_Elementor {
 		}
 
 		$manager->add_category(
-			'scale-ring-size',
+			'ws-scale-ring-size',
 			array(
-				'title' => __( 'Scale Ring Size', 'scale-ring-size' ),
+				'title' => __( 'WS Scale Ring Size', 'ws-scale-ring-size' ),
 				'icon'  => 'eicon-circle-o',
 			)
 		);

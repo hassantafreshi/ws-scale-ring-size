@@ -12,7 +12,7 @@
  * ppmm = ppi / 25.4 / devicePixelRatio, which also cancels out desktop browser
  * zoom because zoom is folded into devicePixelRatio.
  *
- * @package ScaleRingSize
+ * @package WSScaleRingSize
  */
 
 defined( 'ABSPATH' ) || exit;

@@ -2,7 +2,7 @@
 /**
  * Plugin bootstrapper.
  *
- * @package ScaleRingSize
+ * @package WSScaleRingSize
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -68,34 +68,7 @@ class SRSZ_Plugin {
 		( new SRSZ_Elementor() )->hooks();
 		( new SRSZ_WPBakery() )->hooks();
 
-		$this->register_translations();
-
 		add_filter( 'plugin_action_links_' . SRSZ_BASENAME, array( $this, 'action_links' ) );
-	}
-
-	/**
-	 * Points WordPress at the bundled translations.
-	 *
-	 * Since 4.6 WordPress loads a text domain the first time a string is asked
-	 * for, so load_plugin_textdomain() is unnecessary work and loads the
-	 * catalogue earlier than needed. All the loader is missing is the location
-	 * of the files that ship with the plugin, which is what this registers.
-	 * Translations installed into wp-content/languages/plugins still win.
-	 *
-	 * @return void
-	 */
-	public function register_translations() {
-		if ( ! isset( $GLOBALS['wp_textdomain_registry'] ) ) {
-			return;
-		}
-
-		$registry = $GLOBALS['wp_textdomain_registry'];
-
-		if ( ! is_object( $registry ) || ! method_exists( $registry, 'set_custom_path' ) ) {
-			return;
-		}
-
-		$registry->set_custom_path( 'scale-ring-size', SRSZ_DIR . 'languages' );
 	}
 
 	/**
@@ -112,7 +85,7 @@ class SRSZ_Plugin {
 			sprintf(
 				'<a href="%s">%s</a>',
 				esc_url( $url ),
-				esc_html__( 'Settings', 'scale-ring-size' )
+				esc_html__( 'Settings', 'ws-scale-ring-size' )
 			)
 		);
 

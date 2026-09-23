@@ -5,7 +5,7 @@
  * Every conversion is driven by the inner circumference in millimetres, which is
  * also the ISO 8653 / EU size number and the number used across Iran.
  *
- * @package ScaleRingSize
+ * @package WSScaleRingSize
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -22,11 +22,11 @@ class SRSZ_Sizes {
 	 */
 	public static function systems() {
 		return array(
-			'iso' => __( 'ISO / EU / Iran (circumference in mm)', 'scale-ring-size' ),
-			'us'  => __( 'US / Canada', 'scale-ring-size' ),
-			'uk'  => __( 'UK / Australia', 'scale-ring-size' ),
-			'jp'  => __( 'Japan / China', 'scale-ring-size' ),
-			'ch'  => __( 'Switzerland', 'scale-ring-size' ),
+			'iso' => __( 'ISO / EU / Iran (circumference in mm)', 'ws-scale-ring-size' ),
+			'us'  => __( 'US / Canada', 'ws-scale-ring-size' ),
+			'uk'  => __( 'UK / Australia', 'ws-scale-ring-size' ),
+			'jp'  => __( 'Japan / China', 'ws-scale-ring-size' ),
+			'ch'  => __( 'Switzerland', 'ws-scale-ring-size' ),
 		);
 	}
 
@@ -37,11 +37,11 @@ class SRSZ_Sizes {
 	 */
 	public static function short_labels() {
 		return array(
-			'iso' => __( 'Size (ISO)', 'scale-ring-size' ),
-			'us'  => __( 'US', 'scale-ring-size' ),
-			'uk'  => __( 'UK', 'scale-ring-size' ),
-			'jp'  => __( 'JP', 'scale-ring-size' ),
-			'ch'  => __( 'CH', 'scale-ring-size' ),
+			'iso' => __( 'Size (ISO)', 'ws-scale-ring-size' ),
+			'us'  => __( 'US', 'ws-scale-ring-size' ),
+			'uk'  => __( 'UK', 'ws-scale-ring-size' ),
+			'jp'  => __( 'JP', 'ws-scale-ring-size' ),
+			'ch'  => __( 'CH', 'ws-scale-ring-size' ),
 		);
 	}
 

@@ -2,7 +2,7 @@
 /**
  * Gutenberg block registration.
  *
- * @package ScaleRingSize
+ * @package WSScaleRingSize
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -12,7 +12,7 @@ defined( 'ABSPATH' ) || exit;
  */
 class SRSZ_Block {
 
-	const NAME = 'scale-ring-size/ring-sizer';
+	const NAME = 'ws-scale-ring-size/ring-sizer';
 
 	/**
 	 * Markup renderer.
@@ -48,14 +48,14 @@ class SRSZ_Block {
 	 */
 	public function category( $categories ) {
 		foreach ( $categories as $category ) {
-			if ( isset( $category['slug'] ) && 'scale-ring-size' === $category['slug'] ) {
+			if ( isset( $category['slug'] ) && 'ws-scale-ring-size' === $category['slug'] ) {
 				return $categories;
 			}
 		}
 
 		$categories[] = array(
-			'slug'  => 'scale-ring-size',
-			'title' => __( 'Scale Ring Size', 'scale-ring-size' ),
+			'slug'  => 'ws-scale-ring-size',
+			'title' => __( 'WS Scale Ring Size', 'ws-scale-ring-size' ),
 			'icon'  => null,
 		);
 

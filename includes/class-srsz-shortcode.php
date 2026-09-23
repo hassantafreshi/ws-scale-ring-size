@@ -2,17 +2,17 @@
 /**
  * Shortcode entry point, also used by WPBakery.
  *
- * @package ScaleRingSize
+ * @package WSScaleRingSize
  */
 
 defined( 'ABSPATH' ) || exit;
 
 /**
- * Registers [scale_ring_size].
+ * Registers [ws_scale_ring_size].
  */
 class SRSZ_Shortcode {
 
-	const TAG = 'scale_ring_size';
+	const TAG = 'ws_scale_ring_size';
 
 	/**
 	 * Markup renderer.

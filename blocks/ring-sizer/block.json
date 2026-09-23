@@ -1,13 +1,13 @@
 {
 	"$schema": "https://schemas.wp.org/trunk/block.json",
 	"apiVersion": 3,
-	"name": "scale-ring-size/ring-sizer",
+	"name": "ws-scale-ring-size/ring-sizer",
 	"title": "Ring Sizer",
-	"category": "scale-ring-size",
+	"category": "ws-scale-ring-size",
 	"icon": "marker",
 	"description": "A self-calibrating on-screen ring size finder. It sizes itself to the visitor's screen, then measures with a ring or a piece of thread.",
 	"keywords": [ "ring", "size", "sizer", "jewelry", "jewellery", "measure" ],
-	"textdomain": "scale-ring-size",
+	"textdomain": "ws-scale-ring-size",
 	"supports": {
 		"html": false,
 		"align": [ "wide", "full" ],

@@ -2,7 +2,7 @@
 /**
  * JSON-LD structured data for documents containing the sizer.
  *
- * @package ScaleRingSize
+ * @package WSScaleRingSize
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -141,7 +141,7 @@ class SRSZ_Schema {
 		$schema    = $this->settings->get( 'schema' );
 		$url       = $this->current_url();
 		$publisher = '' !== $schema['publisher'] ? $schema['publisher'] : get_bloginfo( 'name' );
-		$app_name  = '' !== $schema['app_name'] ? $schema['app_name'] : __( 'Ring size calculator', 'scale-ring-size' );
+		$app_name  = '' !== $schema['app_name'] ? $schema['app_name'] : __( 'Ring size calculator', 'ws-scale-ring-size' );
 		$language  = str_replace( '_', '-', get_locale() );
 		$context   = $this->context();
 		$product   = $this->product_reference();
@@ -153,7 +153,7 @@ class SRSZ_Schema {
 			'name'                   => $app_name,
 			'url'                    => $url,
 			'applicationCategory'    => 'UtilitiesApplication',
-			'applicationSubCategory' => __( 'Ring size finder', 'scale-ring-size' ),
+			'applicationSubCategory' => __( 'Ring size finder', 'ws-scale-ring-size' ),
 			'operatingSystem'        => 'Web',
 			'inLanguage'             => $language,
 			'isAccessibleForFree'    => true,
@@ -169,10 +169,10 @@ class SRSZ_Schema {
 				'url'   => home_url( '/' ),
 			),
 			'featureList'            => array(
-				__( 'Automatic screen sizing from the device resolution and pixel density', 'scale-ring-size' ),
-				__( 'Measure by placing a ring on the screen', 'scale-ring-size' ),
-				__( 'Measure the finger with thread or a paper strip', 'scale-ring-size' ),
-				__( 'Conversion between ISO, US, UK and Japanese sizes', 'scale-ring-size' ),
+				__( 'Automatic screen sizing from the device resolution and pixel density', 'ws-scale-ring-size' ),
+				__( 'Measure by placing a ring on the screen', 'ws-scale-ring-size' ),
+				__( 'Measure the finger with thread or a paper strip', 'ws-scale-ring-size' ),
+				__( 'Conversion between ISO, US, UK and Japanese sizes', 'ws-scale-ring-size' ),
 			),
 			'mainEntityOfPage'       => array( '@id' => $url ),
 		);
@@ -191,43 +191,43 @@ class SRSZ_Schema {
 			$howto = array(
 				'@type'      => 'HowTo',
 				'@id'        => $url . '#srsz-howto',
-				'name'       => __( 'How to find your ring size with your phone', 'scale-ring-size' ),
+				'name'       => __( 'How to find your ring size with your phone', 'ws-scale-ring-size' ),
 				'inLanguage' => $language,
 				'totalTime'  => 'PT1M',
 				'tool'       => array(
 					array(
 						'@type' => 'HowToTool',
-						'name'  => __( 'A ring that already fits', 'scale-ring-size' ),
+						'name'  => __( 'A ring that already fits', 'ws-scale-ring-size' ),
 					),
 					array(
 						'@type' => 'HowToTool',
-						'name'  => __( 'A phone or tablet', 'scale-ring-size' ),
+						'name'  => __( 'A phone or tablet', 'ws-scale-ring-size' ),
 					),
 				),
 				'step'       => array(
 					array(
 						'@type'    => 'HowToStep',
 						'position' => 1,
-						'name'     => __( 'Open the page at 100% zoom', 'scale-ring-size' ),
-						'text'     => __( 'The page sizes itself to your screen automatically. Leave the browser zoom at 100% so the circle is drawn in real millimetres.', 'scale-ring-size' ),
+						'name'     => __( 'Open the page at 100% zoom', 'ws-scale-ring-size' ),
+						'text'     => __( 'The page sizes itself to your screen automatically. Leave the browser zoom at 100% so the circle is drawn in real millimetres.', 'ws-scale-ring-size' ),
 					),
 					array(
 						'@type'    => 'HowToStep',
 						'position' => 2,
-						'name'     => __( 'Place the ring on the circle', 'scale-ring-size' ),
-						'text'     => __( 'Lay the phone flat on a table and rest a ring that fits on top of the circle.', 'scale-ring-size' ),
+						'name'     => __( 'Place the ring on the circle', 'ws-scale-ring-size' ),
+						'text'     => __( 'Lay the phone flat on a table and rest a ring that fits on top of the circle.', 'ws-scale-ring-size' ),
 					),
 					array(
 						'@type'    => 'HowToStep',
 						'position' => 3,
-						'name'     => __( 'Match the circle to the band', 'scale-ring-size' ),
-						'text'     => __( 'Shrink or grow the circle until its outline sits exactly under the inside edge of the band.', 'scale-ring-size' ),
+						'name'     => __( 'Match the circle to the band', 'ws-scale-ring-size' ),
+						'text'     => __( 'Shrink or grow the circle until its outline sits exactly under the inside edge of the band.', 'ws-scale-ring-size' ),
 					),
 					array(
 						'@type'    => 'HowToStep',
 						'position' => 4,
-						'name'     => __( 'Read the size', 'scale-ring-size' ),
-						'text'     => __( 'The number shown on screen is your ring size. Use it when you order.', 'scale-ring-size' ),
+						'name'     => __( 'Read the size', 'ws-scale-ring-size' ),
+						'text'     => __( 'The number shown on screen is your ring size. Use it when you order.', 'ws-scale-ring-size' ),
 					),
 				),
 			);

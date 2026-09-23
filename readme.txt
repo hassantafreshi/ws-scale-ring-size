@@ -1,4 +1,4 @@
-=== Scale Ring Size ===
+=== WS Scale Ring Size ===
 Contributors: hassantafreshi
 Donate link: https://tafreshi.art/scale-ring-size/
 Tags: ring size, ring sizer, jewelry, woocommerce, size guide
@@ -13,13 +13,13 @@ A ring size finder that sizes itself to the visitor's screen, so the circle it d
 
 == Description ==
 
-Scale Ring Size adds an on-screen ring sizer to any page, post or product. The visitor lays a ring they already own on the screen, shrinks the circle to the inside edge of the band, and reads their size. There is nothing to set up and nothing for them to calibrate.
+WS Scale Ring Size adds an on-screen ring sizer to any page, post or product. The visitor lays a ring they already own on the screen, shrinks the circle to the inside edge of the band, and reads their size. There is nothing to set up and nothing for them to calibrate.
 
 **Why on-screen sizers are usually wrong, and how this one is not**
 
 Most of them assume one CSS pixel equals 1/96 inch. That is only true on a classic desktop monitor. On a phone the viewport is scaled for reading distance, so the same circle renders about 40% smaller than intended — enough to be several sizes out.
 
-Scale Ring Size instead reads what the browser really does report: the size of the screen in CSS pixels and the device pixel ratio. Together those identify the handset, and a built-in profile table turns that into the panel's pixels per inch. From there:
+WS Scale Ring Size instead reads what the browser really does report: the size of the screen in CSS pixels and the device pixel ratio. Together those identify the handset, and a built-in profile table turns that into the panel's pixels per inch. From there:
 
 `pixels per mm = pixels per inch / 25.4 / device pixel ratio`
 
@@ -50,10 +50,10 @@ The key is the CSS portrait viewport and the device pixel ratio; the value is th
 
 == Installation ==
 
-1. Upload the `scale-ring-size` folder to `/wp-content/plugins/`, or install the ZIP from **Plugins → Add New → Upload Plugin**.
+1. Upload the `ws-scale-ring-size` folder to `/wp-content/plugins/`, or install the ZIP from **Plugins → Add New → Upload Plugin**.
 2. Activate the plugin.
 3. Open **Tools → Ring Sizer** to set colours, steps and size systems.
-4. Add the **Ring Sizer** block, the Elementor or WPBakery element, or the `[scale_ring_size]` shortcode to a page.
+4. Add the **Ring Sizer** block, the Elementor or WPBakery element, or the `[ws_scale_ring_size]` shortcode to a page.
 
 == Frequently Asked Questions ==
 

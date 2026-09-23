@@ -2,7 +2,7 @@
 /**
  * Settings repository: defaults, reads, sanitisation.
  *
- * @package ScaleRingSize
+ * @package WSScaleRingSize
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -129,20 +129,20 @@ class SRSZ_Settings {
 	public static function default_faq() {
 		return array(
 			array(
-				'q' => __( 'How do I find my ring size without a ring?', 'scale-ring-size' ),
-				'a' => __( 'Wrap a strip of paper or a piece of thread around your finger, mark where the ends meet, then measure the length in millimetres. That number is your finger circumference; enter it in the thread tab.', 'scale-ring-size' ),
+				'q' => __( 'How do I find my ring size without a ring?', 'ws-scale-ring-size' ),
+				'a' => __( 'Wrap a strip of paper or a piece of thread around your finger, mark where the ends meet, then measure the length in millimetres. That number is your finger circumference; enter it in the thread tab.', 'ws-scale-ring-size' ),
 			),
 			array(
-				'q' => __( 'How does the page know how big my screen is?', 'scale-ring-size' ),
-				'a' => __( 'Your browser reports the size of the screen in pixels and how densely those pixels are packed. From those two numbers the page works out how many pixels make a millimetre on your device and draws the circle at its true size. Keep the browser zoom at 100% so the result stays accurate.', 'scale-ring-size' ),
+				'q' => __( 'How does the page know how big my screen is?', 'ws-scale-ring-size' ),
+				'a' => __( 'Your browser reports the size of the screen in pixels and how densely those pixels are packed. From those two numbers the page works out how many pixels make a millimetre on your device and draws the circle at its true size. Keep the browser zoom at 100% so the result stays accurate.', 'ws-scale-ring-size' ),
 			),
 			array(
-				'q' => __( 'When is the best time to measure?', 'scale-ring-size' ),
-				'a' => __( 'Measure at the end of the day at room temperature. Fingers are smaller in the morning and in the cold, and larger in heat.', 'scale-ring-size' ),
+				'q' => __( 'When is the best time to measure?', 'ws-scale-ring-size' ),
+				'a' => __( 'Measure at the end of the day at room temperature. Fingers are smaller in the morning and in the cold, and larger in heat.', 'ws-scale-ring-size' ),
 			),
 			array(
-				'q' => __( 'I am between two sizes. Which should I order?', 'scale-ring-size' ),
-				'a' => __( 'Choose the larger size, especially if your knuckle is wide or the band is broad.', 'scale-ring-size' ),
+				'q' => __( 'I am between two sizes. Which should I order?', 'ws-scale-ring-size' ),
+				'a' => __( 'Choose the larger size, especially if your knuckle is wide or the band is broad.', 'ws-scale-ring-size' ),
 			),
 		);
 	}
